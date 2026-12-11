@@ -80,6 +80,7 @@ Aucune installation n’est nécessaire : TourSolver fonctionne dans votre navig
 | Importer mes livraisons | [Import des livraisons](import-and-data-setup/import-of-deliveries.md) |
 | Corriger les adresses introuvables sur la carte | [Corriger les adresses non géocodées](import-and-data-setup/fix-addresses-that-are-not-geocoded.md) |
 | Créer un dépôt | [Créer un dépôt](import-and-data-setup/create-a-depot.md) |
+| Démarrer les tournées depuis un dépôt avancé proche de la zone de livraison | [Démarrer les tournées depuis un dépôt avancé](operations-and-route-management/start-routes-from-a-forward-depot.md) |
 | Créer une ressource | [Création d'une ressource](resource-and-vehicle-management/creating-a-resource.md) |
 | Optimiser mes livraisons | [Optimiser vos livraisons](operations-and-route-management/optimize-your-deliveries.md) |
 | Modifier les tournées à la main | [Modifier les tournées manuellement : réordonner, verrouiller et annuler](operations-and-route-management/edit-routes-manually-reorder-lock-and-undo.md) |

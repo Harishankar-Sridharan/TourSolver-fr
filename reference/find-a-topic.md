@@ -62,6 +62,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
+| [Démarrer les tournées depuis un dépôt avancé](../operations-and-route-management/start-routes-from-a-forward-depot.md) | Opérations et gestion des tournées | Créez un dépôt avancé proche de la zone de livraison et faites-en le point de départ des tournées de vos ressources. |
 | [Désaffecter des livraisons](../simulation/simulation-deliveries-unassign.md) | Simulation | Cette page explique comment retirer les livraisons sélectionnées des tournées auxquelles elles sont affectées. |
 | [Désaffecter des tournées](../simulation/simulation-routes-unassign.md) | Simulation | Cette page explique comment supprimer l’affectation des tournées sélectionnées. |
 | [Diagnostiquer les visites non planifiées et les tournées incohérentes](../operations-and-route-management/diagnose-unplanned-visits-and-inconsistent-routes.md) | Opérations et gestion des tournées | Découvrez pourquoi certaines visites ne sont pas planifiées ou pourquoi les tournées semblent incohérentes, et vérifiez les contraintes des visites et des ressources à l’origine des problèmes les plus fréquents. |

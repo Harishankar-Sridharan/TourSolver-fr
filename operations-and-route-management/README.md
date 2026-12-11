@@ -30,6 +30,7 @@ Utilisez les pages de cette section pour optimiser vos livraisons, partager vos 
 * [Évaluer vos tournées existantes](evaluate-your-existing-routes.md)
 * [Diagnostiquer les visites non planifiées et les tournées incohérentes](diagnose-unplanned-visits-and-inconsistent-routes.md)
 * [Planifier les rechargements, le multi-dépôt et les tournées avec nuitées](plan-reloads-multi-depot-and-overnight-routes.md)
+* [Démarrer les tournées depuis un dépôt avancé](start-routes-from-a-forward-depot.md)
 * [Optimiser sur plusieurs semaines avec des fréquences](optimize-over-several-weeks-with-frequencies.md)
 * [Modifier les tournées manuellement : réordonner, verrouiller et annuler](edit-routes-manually-reorder-lock-and-undo.md)
 * [Affecter des secteurs (sectorisation)](assign-territories-sectorization.md)

@@ -34,6 +34,7 @@
   * [Évaluer vos tournées existantes](operations-and-route-management/evaluate-your-existing-routes.md)
   * [Diagnostiquer les visites non planifiées et les tournées incohérentes](operations-and-route-management/diagnose-unplanned-visits-and-inconsistent-routes.md)
   * [Planifier les rechargements, le multi-dépôt et les tournées avec nuitées](operations-and-route-management/plan-reloads-multi-depot-and-overnight-routes.md)
+  * [Démarrer les tournées depuis un dépôt avancé](operations-and-route-management/start-routes-from-a-forward-depot.md)
   * [Optimiser sur plusieurs semaines avec des fréquences](operations-and-route-management/optimize-over-several-weeks-with-frequencies.md)
   * [Modifier les tournées manuellement : réordonner, verrouiller et annuler](operations-and-route-management/edit-routes-manually-reorder-lock-and-undo.md)
   * [Affecter des secteurs (sectorisation)](operations-and-route-management/assign-territories-sectorization.md)

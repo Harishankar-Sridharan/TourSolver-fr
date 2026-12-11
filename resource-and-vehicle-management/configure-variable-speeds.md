@@ -1,6 +1,6 @@
 # Configurer des vitesses variables
 
-Rendez les temps de trajet de vos tournées plus réalistes en appliquant des vitesses différentes selon l’heure de la journée, par exemple des vitesses plus lentes aux heures de pointe ou dans les embouteillages en ville.
+Rendez les temps de trajet de vos tournées plus réalistes en appliquant des vitesses différentes selon l’heure de la journée, par exemple des vitesses plus lentes aux heures de pointe ou dans les embouteillages en ville. On parle aussi de **congestion horaire** : chaque tournée est calculée selon l’heure à laquelle elle a lieu, car une route à 8 h ne se parcourt pas à la même vitesse que la même route à minuit.
 
 ## Avant de commencer
 
