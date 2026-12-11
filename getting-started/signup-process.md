@@ -94,6 +94,10 @@ Après avoir créé votre profil, vous arriverez automatiquement sur la page d'i
 
 3. Cliquez sur **C'est parti**
 
+**Résultat** : Votre compte TourSolver est prêt. Le compte d'essai vous permet d'explorer la plateforme avec jusqu'à 5 conducteurs, jusqu'à 5 optimisations d'itinéraires par jour et jusqu'à 250 livraisons par optimisation.
+
+<figure><img src="../.gitbook/assets/SignupProcess_TrialHome_FR_001.jpg" alt="La page d'accueil de TourSolver avec le panneau Informations d'essai"><figcaption></figcaption></figure>
+
 ***
 
 ## 5. Connexion pour la première fois
