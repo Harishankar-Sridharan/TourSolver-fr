@@ -20,6 +20,8 @@ Pour commencer à gérer ou créer un dépôt, suivez ces étapes :
 
 Lorsque vous créez un nouveau dépôt, vous remplissez des informations réparties sur trois sections principales : Général, Planification et Quantité. Chaque section contrôle un aspect différent du fonctionnement du dépôt au sein de votre planification et gestion des ressources.
 
+**Dépôts consécutifs maximum** : Le nombre de dépôts qu’une ressource peut visiter l’un après l’autre dans la même tournée, réglé dans **Configuration** > **Véhicules et optimisation** > **Options de calcul**. Pour référence, consultez la contrainte [Dépôts consécutifs maximum](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-depots/max-consecutive-depots).
+
 ### A. Section Général
 
 Cette section gère l'identification de base et les règles principales pour votre dépôt.
@@ -98,9 +100,6 @@ Vous pouvez facilement gérer plusieurs entrées de dépôt à la fois en utilis
 
 <figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
 
-{% hint style="info" %}
-**Plusieurs dépôts dans la même tournée** : Si vos véhicules chargent ou déchargent dans différents dépôts l’un après l’autre, réglez **Dépôts consécutifs maximum** dans **Configuration** > **Véhicules et optimisation** > **Options de calcul**. Consultez la contrainte [Dépôts consécutifs maximum](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-depots/max-consecutive-depots).
-{% endhint %}
 
 ## Rubriques connexes
 
