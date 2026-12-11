@@ -97,3 +97,11 @@ Vous pouvez facilement gérer plusieurs entrées de dépôt à la fois en utilis
 3. Cliquez sur **Importer**, puis sélectionnez Parcourir Excel pour choisir un fichier et l'importer, ou faites simplement glisser et déposer votre fichier dans la zone de téléchargement.
 
 <figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+**Plusieurs dépôts dans la même tournée** : Si vos véhicules chargent ou déchargent dans différents dépôts l’un après l’autre, réglez **Dépôts consécutifs maximum** dans **Configuration** > **Véhicules et optimisation** > **Options de calcul**. Consultez la contrainte [Dépôts consécutifs maximum](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-depots/max-consecutive-depots).
+{% endhint %}
+
+## Rubriques connexes
+
+* [Dépôts consécutifs maximum (Contraintes)](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-depots/max-consecutive-depots)
