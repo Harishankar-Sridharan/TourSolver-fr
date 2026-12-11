@@ -29,8 +29,8 @@ Une fois que vous aurez terminé le processus d'inscription, votre compte TourSo
 
 L'avantage du compte d'essai est qu'il vous permet de tester la plateforme immédiatement. Pendant la période d'essai, vous pouvez explorer la plateforme avec les limites suivantes :
 
-* Jusqu'à 5 conducteurs
-* Jusqu'à 5 optimisations d'itinéraires par jour
+* Jusqu'à 5 ressources (conducteurs)
+* Jusqu'à 5 optimisations de ressources par jour
 * Jusqu'à 250 livraisons par optimisation
 
 Ces limites vous permettent de tester des scénarios réels et d'expérimenter la fonctionnalité complète de la plateforme sans configuration complexe.
@@ -94,7 +94,11 @@ Après avoir créé votre profil, vous arriverez automatiquement sur la page d'i
 
 3. Cliquez sur **C'est parti**
 
-**Résultat** : Votre compte TourSolver est prêt. Le compte d'essai vous permet d'explorer la plateforme avec jusqu'à 5 conducteurs, jusqu'à 5 optimisations d'itinéraires par jour et jusqu'à 250 livraisons par optimisation.
+**Résultat** : Votre compte TourSolver est prêt, et la page d'accueil s'ouvre. Le panneau **Informations d'essai** indique que vous pouvez explorer la plateforme pendant 14 jours, avec ces limites :
+
+1. **Nombre de ressources** : jusqu'à 5 ressources (conducteurs).
+2. **Optimisations de ressources par jour** : jusqu'à 5 optimisations par jour.
+3. **Nombre de livraisons** : jusqu'à 250 livraisons par optimisation.
 
 <figure><img src="../.gitbook/assets/SignupProcess_TrialHome_FR_001.jpg" alt="La page d'accueil de TourSolver avec le panneau Informations d'essai"><figcaption></figcaption></figure>
 
