@@ -45,7 +45,7 @@ Pour les messages relatifs aux capacités, aux compétences et aux jours travail
 **Raisons** : "None of the available resources is compatible with the client.", "The time window end time is earlier than the start time." ou "The time window seems extremely short."
 
 * **Fin avant le début** : vérifiez que l’heure de fermeture est postérieure à l’heure d’ouverture.
-* **Fenêtre qui passe minuit** : saisissez l’heure de fermeture au-delà de 24:00. Par exemple, pour une visite de 23 h à 2 h, saisissez **23:00** à **26:00**. Si vous saisissez 23:00 à 02:00, l’heure de fermeture est antérieure à l’heure d’ouverture, et la visite n’est pas planifiée.
+* **Fenêtre qui passe minuit** : les fenêtres horaires qui passent minuit et les heures après 24:00 ne sont pas prises en charge. Décalez les heures pour qu’elles tiennent dans la même journée, par exemple 19:00 à 23:00 au lieu de 23:00 à 03:00, puis rajoutez ce décalage aux heures planifiées après l’optimisation. Voir [Heures d’ouverture/fermeture 1 à 10](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-deliveries/availability/opening-closing-hours-1-to-10). Si l’heure de fermeture est antérieure à l’heure d’ouverture, la visite n’est pas planifiée.
 * **Fenêtre courte** : vérifiez que la durée de la visite tient dans la fenêtre horaire.
 * **Jours d’ouverture** : associez à chaque **Heure d’ouverture** un **Jour d’ouverture** portant le même numéro. Les jours d’ouverture des visites limitent aussi les jours que vous pouvez sélectionner dans **Définir le périmètre de l’optimisation**.
 
@@ -113,7 +113,7 @@ UseCase_RouteDiagnosis.xlsx
 | **U03** | Fenêtre horaire de 5 minutes, de 9 h 00 à 9 h 05. | Planifiée, car la visite commence dans la fenêtre. |
 | **U04** | Fréquence de visite **2/5**, mais les jours d’ouverture de U02 et U03 limitent la période à un jour. | "The frequency denominator is bigger than the number of days" |
 
-Dans ce cas d’usage, 11 livraisons sont planifiées et 3 ne le sont pas. Pour les planifier, supprimez U01, saisissez la fenêtre horaire de U02 sous la forme 23:00 à 26:00, et optimisez une période d’au moins cinq jours pour U04.
+Dans ce cas d’usage, 11 livraisons sont planifiées et 3 ne le sont pas. Pour les planifier, supprimez U01, décalez la fenêtre horaire de U02 à 19:00-22:00 (4 heures plus tôt) en rajoutant ces 4 heures à l’heure planifiée après l’optimisation, et optimisez une période d’au moins cinq jours pour U04.
 
 ## Conseils
 

@@ -63,7 +63,7 @@ Découvrez pourquoi TourSolver affiche le message « There are no planned visits
 **Raison** : « The time window end time is earlier than the start time. », « An opening time is ignored: it only applies on the days of the Opening days with the same number, and none is defined. » ou « No resource can be found with enough work time. »
 
 * Vérifiez que l’heure de fermeture est postérieure à l’heure d’ouverture.
-* Pour une fenêtre horaire qui passe minuit, saisissez l’heure de fermeture après 24:00, par exemple de 23:00 à 26:00.
+* Une fenêtre horaire qui passe minuit n’est pas prise en charge. Décalez les heures pour qu’elles tiennent dans la même journée, par exemple 19:00 à 23:00 au lieu de 23:00 à 03:00. Voir [Heures d’ouverture/fermeture 1 à 10](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-deliveries/availability/opening-closing-hours-1-to-10).
 * Vérifiez que chaque **Heure d’ouverture** a un **Jour d’ouverture** avec le même numéro.
 * Vérifiez que la durée de la visite tient dans la fenêtre horaire et dans le temps de travail des ressources.
 
