@@ -53,13 +53,17 @@ Permettez à vos ressources de recharger ou de décharger dans vos dépôts pend
 ## Définir les horaires d’ouverture d’un dépôt
 
 1. Dans **Gérer les dépôts**, cliquez sur l’icône **Modifier** du dépôt.
-2. Cliquez sur l’onglet **Planification**.
-3. Saisissez les **Jours d’ouverture**, par exemple **1-7**, ainsi que le **Début** et la **Fin** des **Horaires d’ouverture**.
+2. Cliquez sur l’onglet **Planning**.
+3. Saisissez les **Jours d’ouverture**, par exemple **1-5**, ainsi que le **Début** et la **Fin** des **Horaires d’ouverture 1**, par exemple **8:00 AM** et **6:00 PM**. Cliquez sur l’icône d’horloge pour choisir une heure, ou saisissez-la.
 4. Cliquez sur **Enregistrer**.
 
-<figure><img src="../.gitbook/assets/Reloads_DepotPlanning_001.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-depot-opening-times.png" alt="Onglet Planning d’un dépôt avec les jours d’ouverture et les heures de début et de fin"><figcaption></figcaption></figure>
 
-Pour un dépôt ou une visite ouvert au-delà de minuit, saisissez l’heure de fin après 24:00 dans votre fichier d’import, par exemple **23:00** à **26:00**. Une fenêtre horaire qui se termine avant de commencer n’est pas valide. Voir [Diagnostiquer les visites non planifiées et les tournées incohérentes](diagnose-unplanned-visits-and-inconsistent-routes.md).
+{% hint style="warning" %}
+**Restez dans la même journée** : le début et la fin doivent être le même jour, entre 12:00 AM et 11:59 PM (00:00 à 23:59), et la fin doit être postérieure au début. Les heures après 24:00, comme 26:00, ne sont pas prises en charge, et une fenêtre horaire qui passe minuit n’est pas prise en charge. Pour planifier une fenêtre autour de minuit, décalez les heures pour qu’elles tiennent dans la même journée, comme décrit dans [Heures d’ouverture/fermeture 1 à 10](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-deliveries/availability/opening-closing-hours-1-to-10).
+{% endhint %}
+
+Le format de l’heure suit le **Système horaire** de vos préférences : **12h AM/PM** ou **24h**.
 
 ## Suivre les rechargements dans l’application mobile
 
