@@ -27,8 +27,6 @@ Si vous ne savez pas comment formater votre fichier Excel, vous pouvez télécha
 
 <figure><img src="../.gitbook/assets/image (6) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="https://github.com/Harishankar-Sridharan/Nomadia-Docs-TourSolver-Self-Service/blob/Docs/.gitbook/assets/ImportandDataSetup-ImportofDeliveries_timestamp_0_to_14%E2%80%930_to_18.gif" alt=""><figcaption></figcaption></figure>
-
 💡 **Conseil** : Utilisez toujours les données d'exemple fournies si vous êtes nouveau dans la structure du système. Cela réduit souvent les erreurs de mappage potentielles par la suite !
 
 ***
@@ -64,8 +62,6 @@ Vous devez indiquer au système quelles colonnes de votre feuille de calcul corr
 5. Cliquez sur _ignoré_ pour mapper le champ à une contrainte différente de TourSolver.
 
 <figure><img src="../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://github.com/Harishankar-Sridharan/Nomadia-Docs-TourSolver-Self-Service/blob/Docs/.gitbook/assets/ImportandDataSetup-ImportofDeliveries_timestamp_1_to_58%E2%80%932_to_00.gif" alt=""><figcaption></figcaption></figure>
 
 6. Cliquez sur **afficher tout** pour voir toutes les options de champs possibles. Pour trouver facilement une contrainte, utilisez le champ de recherche **Trouver votre contrainte** : il propose l'autocomplétion pendant la saisie.
 
@@ -120,17 +116,13 @@ Lorsque la vue carte apparaît, les couleurs vous aident à comprendre si vos ad
 
 <figure><img src="../.gitbook/assets/msedge_I56jJ1SpJB.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="https://github.com/Harishankar-Sridharan/Nomadia-Docs-TourSolver-Self-Service/blob/Docs/.gitbook/assets/image%20(31).png" alt=""><figcaption></figcaption></figure>
-
 * **Couleur rouge** indique que l'emplacement a été géocodé uniquement au niveau de la ville ou du code postal.
 
 <figure><img src="../.gitbook/assets/ts-import-red-geocoding.png" alt=""><figcaption></figcaption></figure>
 
 * **Couleur grise** indique que l'emplacement n'a pas été géocodé.
 
-<figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://github.com/Harishankar-Sridharan/Nomadia-Docs-TourSolver-Self-Service/blob/Docs/.gitbook/assets/image%20(32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-gray-geocoding.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
