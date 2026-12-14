@@ -1,12 +1,10 @@
 # 15. Comment obtenir une facture ?
 
-Vous pouvez télécharger votre facture directement depuis votre page de facturation.
+Demandez votre facture à votre responsable de compte ou à l’équipe Sales Admin. TourSolver ne propose pas de page de factures : la fenêtre **Mon abonnement** affiche uniquement votre version, vos livreurs utilisés et votre date d’expiration.
 
-1. Connectez-vous à votre compte.
-2. Aller à **Mon compte** ou **Facturation / Abonnement**.
-
-<figure><img src="../.gitbook/assets/toursolver-account-menu.png" alt="Menu du compte avec l'option Mon abonnement"><figcaption></figcaption></figure>
-
-3. Ouvrir **Factures** ou **Historique de facturation**.
-4. Sélectionnez la facture que vous souhaitez.
-5. Cliquez sur **Télécharger** ou **Voir la facture** pour obtenir le PDF.
+1. Cliquez sur l’**icône utilisateur** en haut à droite de TourSolver.
+2. Cliquez sur **Mon abonnement** pour vérifier votre version et votre date d’expiration.
+3. Contactez votre responsable de compte ou l’équipe Sales Admin. Indiquez-leur :
+   * Le nom de votre société et l’adresse e-mail de votre compte administrateur TourSolver.
+   * La facture dont vous avez besoin, par exemple la période ou le numéro de facture.
+4. Ils vous envoient la facture au format PDF.
