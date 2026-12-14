@@ -131,4 +131,5 @@ Lorsque la vue carte apparaît, les couleurs vous aident à comprendre si vos ad
 Voici quelques façons de rendre l'importation de vos données plus rapide et plus précise :
 
 * 💡 **Donnez la priorité au jaune :** Lorsque vous examinez la vue carte, vous savez que les emplacements jaunes sont fiables (géocodés au niveau des rues). Concentrez votre attention sur tous les emplacements marqués **Gris**.
+* 💡 **Vérifiez le mappage automatique :** si votre fichier n'utilise pas le modèle d'exemple, TourSolver associe automatiquement vos colonnes (mappage automatique par IA). Un bandeau indique combien de champs ont été associés automatiquement et quels champs sont à vérifier. Vérifiez ces champs avant de cliquer sur **Suivant**.
 * 💡 **Maîtriser l'efficacité du mappage :** Si vous avez besoin de changer rapidement la façon dont un champ est associé, rappelez-vous que vous pouvez choisir de **ignorer** le mappage actuel puis sélectionner immédiatement le bon nom de champ. C'est plus rapide que de corriger les données dans votre feuille de calcul en dehors du système.
