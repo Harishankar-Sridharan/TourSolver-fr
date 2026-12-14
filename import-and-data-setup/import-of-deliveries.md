@@ -55,7 +55,7 @@ Vous devez indiquer au système quelles colonnes de votre feuille de calcul corr
 
 <figure><img src="../.gitbook/assets/image (7) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-2. Une fenêtre de mappage apparaîtra, vous invitant à faire correspondre vos champs Excel avec les champs requis par le serveur.
+2. TourSolver vérifie d'abord vos adresses automatiquement. Une fenêtre de mappage apparaît ensuite, vous invitant à faire correspondre vos champs Excel avec les champs requis par le serveur.
 3. Si un champ est déjà correctement mappé (comme c'est le cas si vous utilisez le modèle), vous pouvez ignorer le mappage pour ce champ.
 
 **Pour réinitialiser ou ajuster un mappage de champ (en utilisant l'ID client et le nom comme exemple) :**
@@ -91,7 +91,7 @@ Après avoir confirmé le mapping des données, vous pouvez passer à la vue car
 
 <figure><img src="../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
 
-2. La vue carte apparaîtra, affichant vos emplacements avec les couleurs de géocodage
+2. La page **Affiner les adresses** apparaît. Elle liste vos livraisons avec leurs couleurs de géocodage et les affiche sur la carte.
 
 <figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
 
@@ -100,7 +100,7 @@ Après avoir confirmé le mapping des données, vous pouvez passer à la vue car
 
 <figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
 
-5. Cliquez sur **Optimiser mes itinéraires** pour commencer le calcul de l'itinéraire
+5. Cliquez sur **Créer le plan de tournées** pour commencer le calcul de l'itinéraire
 
 <figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
 
