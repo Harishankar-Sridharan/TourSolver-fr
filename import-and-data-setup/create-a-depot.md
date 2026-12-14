@@ -91,12 +91,22 @@ Pour gérer vos dépôts efficacement, surtout si vous avez un grand nombre d'em
 
 Vous pouvez facilement gérer plusieurs entrées de dépôt à la fois en utilisant les fonctions d'importation et d'exportation.
 
-1. Sur l'écran principal de gestion des dépôts, cliquez sur le **menu Actions** .
-2. Cliquez sur **Exporter** pour télécharger le fichier.
+### Exporter des dépôts
 
-<figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
+1. Sur l'écran principal de gestion des dépôts, sélectionnez le dépôt à exporter. Pour en sélectionner plusieurs, cochez la case au début de chaque ligne. Pour tout sélectionner, cochez la case de l'en-tête du tableau. Le compteur en bas à gauche indique le nombre de dépôts sélectionnés, par exemple **Sélection : 1 - Total : 2**.
+2. Cliquez sur le **menu Actions**.
+3. Cliquez sur **Exporter** pour télécharger le fichier.
 
-3. Cliquez sur **Importer**, puis sélectionnez Parcourir Excel pour choisir un fichier et l'importer, ou faites simplement glisser et déposer votre fichier dans la zone de téléchargement.
+<figure><img src="../.gitbook/assets/ts-depot-select-before-export.png" alt="Liste Gérer les dépôts avec un dépôt sélectionné et le menu Actions ouvert"><figcaption></figcaption></figure>
+
+{% hint style="warning" %}
+**Sélectionnez avant d'exporter** : l'export contient uniquement les dépôts sélectionnés. Si vous ne sélectionnez aucun dépôt, l'export contient tous vos dépôts.
+{% endhint %}
+
+### Importer des dépôts
+
+1. Cliquez sur le **menu Actions**.
+2. Cliquez sur **Importer**, puis sélectionnez Parcourir Excel pour choisir un fichier et l'importer, ou faites simplement glisser et déposer votre fichier dans la zone de téléchargement.
 
 <figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
 
