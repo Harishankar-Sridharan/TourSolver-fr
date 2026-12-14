@@ -7,6 +7,8 @@ Avec des ajouts récents tels que **le Bangladesh, le Bhoutan, les Maldives, le 
 
 * **Corée du Nord**
 * **Corée du Sud**
+* **Chine**
+* **Japon**
 
 <figure><img src="../.gitbook/assets/image (33).png" alt=""><figcaption></figcaption></figure>
 

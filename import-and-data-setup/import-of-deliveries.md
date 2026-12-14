@@ -23,6 +23,7 @@ Si vous ne savez pas comment formater votre fichier Excel, vous pouvez télécha
 
 1. Cliquez sur **Télécharger**.
 2. Le fichier Excel contenant les données d'exemple sera téléchargé.
+3. Notez que les données téléchargées utilisent l'adresse localisée de l'agence que vous avez renseignée lors du processus d'onboarding.
 
 <figure><img src="../.gitbook/assets/image (6) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -66,7 +67,7 @@ Vous devez indiquer au système quelles colonnes de votre feuille de calcul corr
 
 <figure><img src="https://github.com/Harishankar-Sridharan/Nomadia-Docs-TourSolver-Self-Service/blob/Docs/.gitbook/assets/ImportandDataSetup-ImportofDeliveries_timestamp_1_to_58%E2%80%932_to_00.gif" alt=""><figcaption></figcaption></figure>
 
-6. Cliquez sur **afficher tout** pour voir toutes les options de champs possibles.
+6. Cliquez sur **afficher tout** pour voir toutes les options de champs possibles. Pour trouver facilement une contrainte, utilisez le champ de recherche : il propose l'autocomplétion pendant la saisie.
 
 <figure><img src="../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -121,6 +122,7 @@ Lorsque la vue carte apparaît, les couleurs vous aident à comprendre si vos ad
 
 <figure><img src="https://github.com/Harishankar-Sridharan/Nomadia-Docs-TourSolver-Self-Service/blob/Docs/.gitbook/assets/image%20(31).png" alt=""><figcaption></figcaption></figure>
 
+* **Couleur rouge** indique que l'emplacement a été géocodé uniquement au niveau de la ville ou du code postal.
 * **Couleur grise** indique que l'emplacement n'a pas été géocodé.
 
 <figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>

@@ -42,10 +42,8 @@ La plupart des erreurs d’import viennent d’une valeur qui ne correspond pas 
 
 ## Préparer le fichier
 
-* **Gardez une seule feuille par fichier** : placez toutes vos livraisons dans une seule feuille, et supprimez les autres feuilles.
 * **Supprimez les colonnes inutilisées** : supprimez les colonnes vides ou inutilisées qui sont associées à une contrainte, par exemple les champs d’évaluation lorsque vous n’utilisez pas le mode évaluation.
 * **Utilisez un point pour les décimales** : saisissez **2.5**, et non **2,5**.
-* **Évitez les apostrophes dans les noms de ressources** : une apostrophe dans un nom de ressource peut bloquer l’import.
 * **Vérifiez les dates** : si toutes les dates sont décalées d’environ quatre ans, votre fichier Excel utilise le calendrier depuis 1904. Dans Excel, désactivez l’option **Utiliser le calendrier depuis 1904**, puis vérifiez à nouveau les dates.
 
 ## Renseigner la colonne Compatibilité avec les ressources

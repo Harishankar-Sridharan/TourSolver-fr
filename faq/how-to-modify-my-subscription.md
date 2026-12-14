@@ -4,6 +4,9 @@ Vous pouvez mettre à jour votre forfait, la quantité de licences ou les inform
 
 1. Connectez-vous à votre compte.
 2. Accédez à **Paramètres → Abonnement / Facturation**.
+
+<figure><img src="../.gitbook/assets/toursolver-my-subscription.png" alt="Fenêtre Mon abonnement"><figcaption></figcaption></figure>
+
 3. Cliquez sur **Modifier l'abonnement**.
 4. Choisissez ce que vous souhaitez modifier :
    * Mettre à jour le forfait
