@@ -52,10 +52,14 @@ Utilisez cette option pour intégrer un nouvel employé qui a besoin d’un iden
 <figure><img src="../.gitbook/assets/image (2) (1) (2).png" alt=""><figcaption></figcaption></figure>
 
 3. Dans la section **Accès**, saisissez l’**Identifiant de connexion**, le **Prénom** et le **Nom**.
-4. Définissez le **Type d’accès**. Pour l’accès web, activez **Accès Web**. Pour l’accès mobile, activez **Accès Mobile**.
-5. Saisissez le **mot de passe**.
+4. Définissez le type d’accès. Pour un utilisateur web, activez **Activé** sous **Accès web**. Pour un utilisateur mobile, activez **Activé** sous **Accès mobile**.
+5. Pour un utilisateur mobile uniquement, saisissez le **Mot de passe (app mobile)**. Ne saisissez pas de mot de passe pour un utilisateur web : TourSolver lui envoie un e-mail d’onboarding, et il définit lui-même son mot de passe avec le lien de cet e-mail. Voir [Renvoyer l’e-mail d’invitation](#renvoyer-le-mail-dinvitation).
 
-<figure><img src="../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-user-access-web-mobile.png" alt="Onglet Accès d’un nouvel utilisateur : Accès web sans mot de passe, et Accès mobile avec le champ Mot de passe (app mobile)"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+**Mot de passe uniquement pour un utilisateur mobile** : le champ **Mot de passe (app mobile)** apparaît seulement lorsque vous activez **Accès mobile**, et il est obligatoire. **Accès web** n’a pas de champ de mot de passe, car l’utilisateur web définit son mot de passe depuis l’e-mail d’onboarding.
+{% endhint %}
 
 6. Dans la section **Rôles et droits**, activez tous les rôles nécessaires, tels qu’administrateur, optimisation ou dépôt.
 7. Dans la section **Agences**, cliquez sur les agences à attribuer, puis cliquez sur la flèche droite pour les déplacer dans la liste des agences attribuées.
@@ -174,7 +178,7 @@ Si vous ne trouvez pas l’utilisateur, l’adresse e-mail est peut-être utilis
 {% endhint %}
 
 {% hint style="warning" %}
-**Exigence du mot de passe** : le mot de passe doit contenir **8 caractères** et inclure au moins **un chiffre** et **un caractère spécial**.
+**Exigence du mot de passe** : le mot de passe de l’application mobile doit contenir **8 caractères** et inclure au moins **un chiffre** et **un caractère spécial**.
 {% endhint %}
 
 ## Rubriques connexes
