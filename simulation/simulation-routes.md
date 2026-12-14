@@ -33,6 +33,7 @@ Chaque tournée a sa propre couleur, que vous voyez également sur la carte et d
 * [Désaffecter des tournées](simulation-routes-unassign.md) : supprimez l’affectation des tournées sélectionnées.
 * [Réordonner des tournées](simulation-routes-reorder.md) : modifiez l’ordre des arrêts des tournées sélectionnées.
 * [Inverser des tournées](simulation-routes-reverse.md) : inversez l’ordre des arrêts des tournées sélectionnées.
+* [Déplacer une visite vers une autre tournée](simulation-routes-move-visit.md) : déplacez une visite d’une tournée vers une autre avec Affecter des livraisons.
 * [Verrouiller et déverrouiller des tournées](simulation-routes-lock-unlock.md) : conservez les tournées en l’état, ou rendez-les à nouveau modifiables.
 * [Supprimer des tournées](simulation-routes-delete.md) : retirez les tournées sélectionnées de la simulation.
 * [Personnaliser la liste des tournées](simulation-routes-customize-list.md) : choisissez les colonnes et modifiez les couleurs des tournées.

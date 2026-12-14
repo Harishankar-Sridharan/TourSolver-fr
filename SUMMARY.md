@@ -65,6 +65,7 @@
     * [Désaffecter des tournées](simulation/simulation-routes-unassign.md)
     * [Réordonner des tournées](simulation/simulation-routes-reorder.md)
     * [Inverser des tournées](simulation/simulation-routes-reverse.md)
+    * [Déplacer une visite vers une autre tournée](simulation/simulation-routes-move-visit.md)
     * [Verrouiller et déverrouiller des tournées](simulation/simulation-routes-lock-unlock.md)
     * [Supprimer des tournées](simulation/simulation-routes-delete.md)
     * [Personnaliser la liste des tournées](simulation/simulation-routes-customize-list.md)
