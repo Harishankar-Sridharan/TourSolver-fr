@@ -1,6 +1,28 @@
 # 15. Comment obtenir une facture ?
 
-Demandez votre facture à votre responsable de compte ou à l’équipe Sales Admin. TourSolver ne propose pas de page de factures : la fenêtre **Mon abonnement** affiche uniquement votre version, vos livreurs utilisés et votre date d’expiration.
+Demandez votre facture à votre responsable de compte ou à l’équipe Sales Admin. Le menu **Invoice** (Factures) est disponible dans le menu du profil une fois votre compte passé à la version complète (TourSolver One). La fenêtre **Mon abonnement** affiche uniquement votre version, vos livreurs utilisés et votre date d’expiration, sans liste de factures.
+
+## Obtenir le menu Invoice : passer d’un compte d’essai à la version complète
+
+Pour obtenir le menu **Invoice** à partir d’un nouveau compte d’essai :
+
+1. Sur la page de connexion, cliquez sur **Sign up for free** (s’inscrire gratuitement).
+
+<figure><img src="../.gitbook/assets/ts-invoice-signup.png" alt="Page de connexion avec le bouton Sign up for free"><figcaption></figcaption></figure>
+
+2. Renseignez les informations du compte pour créer un compte d’essai.
+3. Une fois le compte créé, vous obtenez le compte d’essai. Le bloc **Trial information** de la page d’accueil indique les limites de l’essai.
+4. Cliquez sur **Switch to the full version** (passer à la version complète), dans le bloc **Trial information** ou en bas du menu de gauche.
+
+<figure><img src="../.gitbook/assets/ts-invoice-trial-home.png" alt="Page d’accueil d’un compte d’essai avec le bouton Switch to the full version"><figcaption></figcaption></figure>
+
+5. Vous êtes redirigé vers la page de paiement. Poursuivez pour passer à TourSolver One. Après le passage à la version complète, le menu **Invoice** est disponible dans le menu du profil, que vous ouvrez avec l’icône utilisateur en haut à droite.
+
+<figure><img src="../.gitbook/assets/ts-invoice-profile-menu.png" alt="Menu du profil d’un compte d’essai : News, My preferences, My subscription, Help me et Logout"><figcaption></figcaption></figure>
+
+Le menu du profil de cette capture provient d’un compte d’essai : il n’affiche donc pas encore le menu **Invoice**. Les captures sont en anglais, car les pages d’inscription et d’essai ont été capturées dans l’interface anglaise.
+
+## Demander une facture
 
 1. Cliquez sur l’**icône utilisateur** en haut à droite de TourSolver.
 2. Cliquez sur **Mon abonnement** pour vérifier votre version et votre date d’expiration.
