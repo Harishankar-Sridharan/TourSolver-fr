@@ -67,7 +67,7 @@ Vous devez indiquer au système quelles colonnes de votre feuille de calcul corr
 
 <figure><img src="https://github.com/Harishankar-Sridharan/Nomadia-Docs-TourSolver-Self-Service/blob/Docs/.gitbook/assets/ImportandDataSetup-ImportofDeliveries_timestamp_1_to_58%E2%80%932_to_00.gif" alt=""><figcaption></figcaption></figure>
 
-6. Cliquez sur **afficher tout** pour voir toutes les options de champs possibles. Pour trouver facilement une contrainte, utilisez le champ de recherche : il propose l'autocomplétion pendant la saisie.
+6. Cliquez sur **afficher tout** pour voir toutes les options de champs possibles. Pour trouver facilement une contrainte, utilisez le champ de recherche **Trouver votre contrainte** : il propose l'autocomplétion pendant la saisie.
 
 <figure><img src="../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -104,7 +104,7 @@ Après avoir confirmé le mapping des données, vous pouvez passer à la vue car
 
 <figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
 
-6. Une fois que vous **démarrez l'optimisation**, le système commencera le processus de calcul.
+6. Dans la fenêtre **Définir le périmètre de l'optimisation**, vérifiez la période et les ressources. Cliquez ensuite sur **Démarrer l'optimisation** pour démarrer le calcul, ou sur **Ouvrir le plan sans optimisation** pour ouvrir le plan sans calculer les itinéraires.
 
 <figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
 
