@@ -25,7 +25,7 @@ Si vous ne savez pas comment formater votre fichier Excel, vous pouvez télécha
 2. Le fichier Excel contenant les données d'exemple sera téléchargé.
 3. Notez que les données téléchargées utilisent l'adresse localisée de l'agence que vous avez renseignée lors du processus d'onboarding.
 
-<figure><img src="../.gitbook/assets/image (6) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-import-page.png" alt=""><figcaption></figcaption></figure>
 
 💡 **Conseil** : Utilisez toujours les données d'exemple fournies si vous êtes nouveau dans la structure du système. Cela réduit souvent les erreurs de mappage potentielles par la suite !
 
@@ -51,7 +51,7 @@ Vous devez indiquer au système quelles colonnes de votre feuille de calcul corr
 
 1. Cliquez sur **importer** pour commencer le processus d'importation de vos données de livraison sur le serveur
 
-<figure><img src="../.gitbook/assets/image (7) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-import-button.png" alt=""><figcaption></figcaption></figure>
 
 2. TourSolver vérifie d'abord vos adresses automatiquement. Une fenêtre de mappage apparaît ensuite, vous invitant à faire correspondre vos champs Excel avec les champs requis par le serveur.
 3. Si un champ est déjà correctement mappé (comme c'est le cas si vous utilisez le modèle), vous pouvez ignorer le mappage pour ce champ.
@@ -61,11 +61,11 @@ Vous devez indiquer au système quelles colonnes de votre feuille de calcul corr
 4. Si un champ est actuellement mappé, vous pouvez choisir de l'ignorer.
 5. Cliquez sur _ignoré_ pour mapper le champ à une contrainte différente de TourSolver.
 
-<figure><img src="../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-mapping-ignored.png" alt=""><figcaption></figcaption></figure>
 
 6. Cliquez sur **afficher tout** pour voir toutes les options de champs possibles. Pour trouver facilement une contrainte, utilisez le champ de recherche **Trouver votre contrainte** : il propose l'autocomplétion pendant la saisie.
 
-<figure><img src="../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-mapping-search.png" alt=""><figcaption></figcaption></figure>
 
 7. Cliquez sur le **ID client** option pour le mapper.
 
@@ -85,7 +85,7 @@ Après avoir confirmé le mapping des données, vous pouvez passer à la vue car
 
 1. Cliquez sur **Suivant** une fois le mappage terminé
 
-<figure><img src="../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-mapping-next.png" alt=""><figcaption></figcaption></figure>
 
 2. La page **Affiner les adresses** apparaît. Elle liste vos livraisons avec leurs couleurs de géocodage et les affiche sur la carte.
 
@@ -94,7 +94,7 @@ Après avoir confirmé le mapping des données, vous pouvez passer à la vue car
 3. Passez en revue le **emplacements** et leurs **couleurs**.
 4. Si vous voyez des emplacements gris, ces adresses n'ont pas été trouvées par le système. Vous devrez peut-être vérifier et corriger ces adresses dans vos données d'origine avant d'optimiser l'itinéraire pour plus de précision
 
-<figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-gray-geocoding.png" alt=""><figcaption></figcaption></figure>
 
 5. Cliquez sur **Créer le plan de tournées** pour commencer le calcul de l'itinéraire
 
@@ -110,11 +110,11 @@ Lorsque la vue carte apparaît, les couleurs vous aident à comprendre si vos ad
 
 * **Couleur jaune** indique que l'emplacement a été géocodé avec succès au niveau de la rue.
 
-<figure><img src="../.gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-refine-addresses.png" alt=""><figcaption></figcaption></figure>
 
 * La couleur verte indique que l'emplacement a été géocodé avec succès au niveau du bâtiment.
 
-<figure><img src="../.gitbook/assets/msedge_I56jJ1SpJB.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-green-geocoding.png" alt=""><figcaption></figcaption></figure>
 
 * **Couleur rouge** indique que l'emplacement a été géocodé uniquement au niveau de la ville ou du code postal.
 
