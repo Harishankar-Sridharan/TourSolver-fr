@@ -69,15 +69,15 @@ Vous devez indiquer au système quelles colonnes de votre feuille de calcul corr
 
 7. Cliquez sur le **ID client** option pour le mapper.
 
-<figure><img src="../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-mapping-customer-id.png" alt=""><figcaption></figcaption></figure>
 
 8. Si vous devez modifier le champ Nom, cliquez sur ignorer sous le mappage de nom actuel.
 
-<figure><img src="../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-mapping-name-ignored.png" alt=""><figcaption></figcaption></figure>
 
 9. Cliquez sur **Nom** pour compléter le mappage du champ de nom
 
-<figure><img src="../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/fr-mapping-name.png" alt=""><figcaption></figcaption></figure>
 
 #### Vérification des données et des résultats de géocodage
 
