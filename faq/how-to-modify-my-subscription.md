@@ -7,7 +7,7 @@ Consultez votre abonnement dans TourSolver, et demandez à votre responsable de 
 
 <figure><img src="../.gitbook/assets/ts-subscription-menu.png" alt="Menu du profil : News, My preferences, My subscription, My invoices, My payment methods et Logout"><figcaption></figcaption></figure>
 
-3. Vérifiez la **Version**, le compteur **Livreurs utilisés**, le compteur **Number of enabled mobile users** (utilisateurs mobiles activés) et la date de **Next billing** (prochaine facturation). La fenêtre comporte aussi un bouton **Modify** (modifier).
+3. Vérifiez la **Version**, le compteur **Livreurs utilisés**, et les autres compteurs de votre version : **SMS consommés** (votre quota de SMS) ou **Number of enabled mobile users** (utilisateurs mobiles activés), et la **Date d’expiration** ou la date de **Next billing** (prochaine facturation). La fenêtre comporte aussi un bouton **Modify** (modifier).
 
 <figure><img src="../.gitbook/assets/ts-subscription-window.png" alt="Fenêtre Mon abonnement"><figcaption></figcaption></figure>
 
