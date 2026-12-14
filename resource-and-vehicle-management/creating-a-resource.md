@@ -6,10 +6,23 @@ Bienvenue ! Ce guide vous expliquera les étapes simples pour définir une Resso
 
 ## 2. Configuration initiale
 
+Chaque ressource appartient à une équipe. Créez d’abord l’équipe, sauf si vous avez déjà l’équipe dont vous avez besoin.
+
+### Créer une équipe
+
+1. Allez dans **Mes livreurs**. La liste **Mes équipes** s’ouvre.
+2. Cliquez sur **Actions**, puis sur **Ajouter**.
+3. Dans la fenêtre **Ajouter une équipe**, saisissez le **Nom** de l’équipe et sélectionnez l’**Agence**.
+4. Cliquez sur **Ajouter** pour créer l’équipe. Pour créer tout de suite la première ressource de l’équipe, cliquez sur **Ajouter et créer une ressource**.
+
+<figure><img src="../.gitbook/assets/ts-add-team.png" alt="Fenêtre Ajouter une équipe avec le nom de l’équipe et l’agence"><figcaption></figcaption></figure>
+
+### Commencer une nouvelle ressource
+
 Pour commencer à définir un nouveau profil de ressource :
 
-1. Allez à la **Page Ressource.**
-2. Cliquez sur **Ajouter** situé dans le menu Actions.
+1. Dans **Mes livreurs**, cliquez sur l’icône **Ouvrir** au début de la ligne de l’équipe. Les ressources de l’équipe s’affichent.
+2. Cliquez sur **Actions**, puis sur **Ajouter**. Le formulaire d’ajout d’un livreur s’ouvre.
 
 <figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
