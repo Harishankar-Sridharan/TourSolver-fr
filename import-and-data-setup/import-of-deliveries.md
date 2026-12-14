@@ -93,7 +93,7 @@ Après avoir confirmé le mapping des données, vous pouvez passer à la vue car
 
 2. La page **Affiner les adresses** apparaît. Elle liste vos livraisons avec leurs couleurs de géocodage et les affiche sur la carte.
 
-<figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-refine-addresses.png" alt=""><figcaption></figcaption></figure>
 
 3. Passez en revue le **emplacements** et leurs **couleurs**.
 4. Si vous voyez des emplacements gris, ces adresses n'ont pas été trouvées par le système. Vous devrez peut-être vérifier et corriger ces adresses dans vos données d'origine avant d'optimiser l'itinéraire pour plus de précision
@@ -102,11 +102,11 @@ Après avoir confirmé le mapping des données, vous pouvez passer à la vue car
 
 5. Cliquez sur **Créer le plan de tournées** pour commencer le calcul de l'itinéraire
 
-<figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-create-tour-plan.png" alt=""><figcaption></figcaption></figure>
 
 6. Dans la fenêtre **Définir le périmètre de l'optimisation**, vérifiez la période et les ressources. Cliquez ensuite sur **Démarrer l'optimisation** pour démarrer le calcul, ou sur **Ouvrir le plan sans optimisation** pour ouvrir le plan sans calculer les itinéraires.
 
-<figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-import-optimization-scope.png" alt=""><figcaption></figcaption></figure>
 
 ## 5. Comprendre le statut du géocodage
 
@@ -123,6 +123,9 @@ Lorsque la vue carte apparaît, les couleurs vous aident à comprendre si vos ad
 <figure><img src="https://github.com/Harishankar-Sridharan/Nomadia-Docs-TourSolver-Self-Service/blob/Docs/.gitbook/assets/image%20(31).png" alt=""><figcaption></figcaption></figure>
 
 * **Couleur rouge** indique que l'emplacement a été géocodé uniquement au niveau de la ville ou du code postal.
+
+<figure><img src="../.gitbook/assets/ts-import-red-geocoding.png" alt=""><figcaption></figcaption></figure>
+
 * **Couleur grise** indique que l'emplacement n'a pas été géocodé.
 
 <figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
