@@ -5,11 +5,11 @@ Consultez votre abonnement dans TourSolver, et demandez à votre responsable de 
 1. Cliquez sur l’**icône utilisateur** en haut à droite de TourSolver.
 2. Cliquez sur **Mon abonnement**.
 
-<figure><img src="../.gitbook/assets/toursolver-account-menu.png" alt="Menu du compte avec l'option Mon abonnement"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-subscription-menu.png" alt="Menu du profil : News, My preferences, My subscription, My invoices, My payment methods et Logout"><figcaption></figcaption></figure>
 
-3. Vérifiez la **Version**, le compteur **Livreurs utilisés**, le compteur **SMS consommés** (version complète) et la **Date d’expiration**.
+3. Vérifiez la **Version**, le compteur **Livreurs utilisés**, le compteur **Number of enabled mobile users** (utilisateurs mobiles activés) et la date de **Next billing** (prochaine facturation). La fenêtre comporte aussi un bouton **Modify** (modifier).
 
-<figure><img src="../.gitbook/assets/toursolver-my-subscription.png" alt="Fenêtre Mon abonnement"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/ts-subscription-window.png" alt="Fenêtre Mon abonnement"><figcaption></figcaption></figure>
 
 4. Cliquez sur **Fermer**.
 
