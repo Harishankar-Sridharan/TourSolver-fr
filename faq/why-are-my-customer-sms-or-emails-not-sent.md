@@ -12,7 +12,7 @@ Découvrez pourquoi vos clients ne reçoivent pas les SMS ou les e-mails de Tour
 * **Service SMS sortant client** et **Service d’e-mail sortant client** : activent l’envoi de tous les messages.
 * **SMS sortants** et **E-mails sortants** de chaque message : activent l’envoi d’un message, par exemple **Fenêtre temporelle à communiquer** ou **Arrivée imminente**.
 * **Téléphone mobile** : le champ d’import qui contient le numéro de téléphone du client.
-* **SMS consommés** : le nombre de SMS envoyés par rapport à votre quota de SMS.
+* **SMS consommés** : le nombre de SMS envoyés par rapport à votre quota de SMS. Vous le trouvez dans **Mon abonnement**.
 * **Liste des SMS envoyés** et **Liste des e-mails envoyés** : les messages envoyés, avec leur statut.
 
 ## Vérifier que les messages sont activés
@@ -38,8 +38,15 @@ Découvrez pourquoi vos clients ne reçoivent pas les SMS ou les e-mails de Tour
 
 ## Vérifier le quota de SMS
 
-1. Cliquez sur **Liste des SMS envoyés**.
-2. Vérifiez **SMS consommés**, par exemple **0 / 50**.
+Vous vérifiez le quota de SMS dans **Mon abonnement**, et non dans la **Liste des SMS envoyés**.
+
+1. Cliquez sur l’**icône utilisateur** en haut à droite de TourSolver.
+2. Cliquez sur **Mon abonnement**.
+3. Vérifiez **SMS consommés**, par exemple **0 / 50**. Le premier nombre est le nombre de SMS que vous avez envoyés, et le second est votre quota de SMS.
+
+<figure><img src="../.gitbook/assets/ts-sms-quota-my-subscription.png" alt="Fenêtre Mon abonnement avec le compteur SMS consommés, 0 sur 50"><figcaption></figcaption></figure>
+
+4. Cliquez sur **Fermer**.
 
 Lorsque plus de 95 % de votre quota est utilisé, TourSolver affiche « More than 95% of your SMS quota has been used. It will be reset on the {DATE}. ». Lorsque le quota est atteint, TourSolver affiche « The limit of your SMS quota has been reached, no SMS was sent. ». Pour augmenter votre quota, voir [Comment augmenter le nombre de ressources, de licences ou le quota de SMS ?](how-do-i-increase-the-number-of-resources-licences-or-the-sms-quota.md).
 

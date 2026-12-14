@@ -8,7 +8,7 @@ Vérifiez combien de ressources votre abonnement autorise, répartissez-les entr
 
 ## Aperçu des fonctionnalités
 
-* **Mon abonnement** : affiche votre version, le nombre de livreurs utilisés par rapport au nombre autorisé par votre abonnement, et la date d’expiration.
+* **Mon abonnement** : affiche votre version, le nombre de livreurs utilisés par rapport au nombre autorisé par votre abonnement, les SMS consommés par rapport à votre quota de SMS, et la date d’expiration.
 * **Nombre max. de ressources** : le nombre de ressources que chaque agence peut utiliser. Le total de toutes les agences ne peut pas dépasser votre abonnement.
 * **Responsable de compte et équipe Sales Admin** : les seuls contacts qui peuvent ajouter des ressources, des licences ou des SMS à votre abonnement. Le support ne peut pas les ajouter.
 
@@ -16,7 +16,7 @@ Vérifiez combien de ressources votre abonnement autorise, répartissez-les entr
 
 1. Cliquez sur l’**icône utilisateur** en haut à droite de TourSolver.
 2. Cliquez sur **Mon abonnement**.
-3. Vérifiez le compteur **Livreurs utilisés**, par exemple **11 / 150**, et la **Date d’expiration**.
+3. Vérifiez le compteur **Livreurs utilisés**, par exemple **11 / 150**, le compteur **SMS consommés** (le quota de SMS), par exemple **0 / 50**, et la **Date d’expiration**.
 
 <figure><img src="../.gitbook/assets/Resources_MySubscription_001.jpg" alt=""><figcaption></figcaption></figure>
 
