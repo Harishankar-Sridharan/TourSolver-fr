@@ -7,7 +7,7 @@ Consultez votre abonnement dans TourSolver, et demandez à votre responsable de 
 
 <figure><img src="../.gitbook/assets/toursolver-account-menu.png" alt="Menu du compte avec l'option Mon abonnement"><figcaption></figcaption></figure>
 
-3. Vérifiez la **Version**, le compteur **Livreurs utilisés** et la **Date d’expiration**.
+3. Vérifiez la **Version**, le compteur **Livreurs utilisés**, le compteur **SMS consommés** (version complète) et la **Date d’expiration**.
 
 <figure><img src="../.gitbook/assets/toursolver-my-subscription.png" alt="Fenêtre Mon abonnement"><figcaption></figcaption></figure>
 
