@@ -1,95 +1,73 @@
 # Créer un dépôt
 
-## 1. Création et gestion des dépôts
+Créez, importez et exportez les dépôts (entrepôts, centres de service ou hubs) que vous utilisez pour la planification et l'allocation des ressources.
 
-Un dépôt est essentiellement un emplacement — un entrepôt, un centre de service ou un hub — que vous devez gérer pour la planification et l'allocation des ressources. En suivant ce guide, vous apprendrez exactement comment créer ces emplacements importants de manière efficace et précise.
+## Avant de commencer
 
-## 2. Configuration initiale
+* Connectez-vous à **TourSolver**.
+* Ouvrez **Configuration** et sélectionnez **Gérer les dépôts** dans le **menu Actions**.
 
-Pour commencer à gérer ou créer un dépôt, suivez ces étapes :
+## Aperçu des fonctionnalités
 
-1. Accédez au **TourSolver application web**. Cliquez sur **Configuration**
+* **Section Général** : définit le nom, l'adresse et les contraintes du dépôt.
+* **Section Planification** : définit les jours d'ouverture, l'heure d'ouverture, ainsi que les heures de début et de fin du dépôt.
+* **Section Quantité** : définit la quantité initiale et l'espace disponible.
+* **Import et export** : gère plusieurs dépôts à la fois.
+* **Dépôts consécutifs maximum** : le nombre de dépôts qu'une ressource peut visiter l'un après l'autre dans la même tournée, réglé dans **Configuration** > **Véhicules et optimisation** > **Options de calcul**. Pour référence, consultez la contrainte [Dépôts consécutifs maximum](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-depots/max-consecutive-depots).
+
+### Détails du dépôt
+
+| Section | Champ ou paramètre | Objectif |
+| ------- | ------------------ | -------- |
+| Général | **Nom** | Étiquette d'identification pour le dépôt. |
+| Général | **Adresse** | Emplacement physique du dépôt. |
+| Général | **Contraintes** | Règles qui gouvernent le fonctionnement du dépôt, telles que Affecter des ressources, Explorer les ressources ou Disponibilité. |
+| Planification | Jours d'ouverture, heure d'ouverture, heure de début, heure de fin | Définit quand le dépôt est opérationnel. Vous pouvez aussi modifier plusieurs jours d'ouverture depuis cette section. |
+| Quantité | Quantité initiale, espace disponible | Définit la capacité et l'inventaire disponibles à l'emplacement. |
+
+## Ouvrir la page des dépôts
+
+1. Accédez à l'application web **TourSolver**.
+2. Cliquez sur **Configuration**.
 
 <figure><img src="../.gitbook/assets/image (21).png" alt=""><figcaption></figcaption></figure>
 
-2. Depuis la **menu Actions**, cliquez sur **Gérer les dépôts**
+3. Depuis le **menu Actions**, cliquez sur **Gérer les dépôts**.
 
 <figure><img src="../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
 
-## 3. Comprendre les détails du dépôt
+## Ajouter un dépôt
 
-Lorsque vous créez un nouveau dépôt, vous remplissez des informations réparties sur trois sections principales : Général, Planification et Quantité. Chaque section contrôle un aspect différent du fonctionnement du dépôt au sein de votre planification et gestion des ressources.
-
-**Dépôts consécutifs maximum** : Le nombre de dépôts qu’une ressource peut visiter l’un après l’autre dans la même tournée, réglé dans **Configuration** > **Véhicules et optimisation** > **Options de calcul**. Pour référence, consultez la contrainte [Dépôts consécutifs maximum](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-depots/max-consecutive-depots).
-
-### A. Section Général
-
-Cette section gère l'identification de base et les règles principales pour votre dépôt.
-
-<table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">Champ/Contrainte</td><td valign="top">Objectif/Avantage</td></tr><tr><td valign="top">Nom</td><td valign="top">Étiquette d'identification pour le dépôt.</td></tr><tr><td valign="top">Adresse</td><td valign="top">Emplacement physique du dépôt.</td></tr><tr><td valign="top">Contraintes</td><td valign="top">Règles qui gouvernent le fonctionnement du dépôt, telles que Affecter des ressources, Explorer les ressources ou Disponibilité.</td></tr></tbody></table>
-
-### B. Section Planification
-
-Cette section définit quand le dépôt est opérationnel.
-
-* Vous pouvez spécifier les jours d'ouverture.
-* Vous pouvez définir l'heure d'ouverture.
-* Vous pouvez définir l'heure de début et de fin spécifiques.
-* Vous avez la possibilité de modifier plusieurs jours d'ouverture depuis cet emplacement.
-
-### C. Section Quantité
-
-Cette section définit la capacité et l'inventaire disponibles à l'emplacement.
-
-* Vous modifierez la quantité initiale.
-* Vous pouvez définir l'espace disponible.
-
-## 4. Création d'un nouveau dépôt
-
-La tâche la plus courante consiste à ajouter un tout nouveau dépôt. Cela nécessite de passer par les trois sections détaillées décrites ci-dessus.
-
-### Ajout d'un nouveau dépôt
-
-1. Depuis la **menu Actions**, cliquez sur **Ajouter**.
+1. Depuis le **menu Actions**, cliquez sur **Ajouter**.
 
 <figure><img src="../.gitbook/assets/image (23).png" alt=""><figcaption></figcaption></figure>
 
-**Dans la section Général, saisissez les informations de base requises.**
-
-2. Saisissez le **Nom** et **Adresse**.
+2. Dans la section **Général**, saisissez le **Nom** et l'**Adresse**.
 
 <figure><img src="../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
 
-**Modifiez les détails de planification.**
-
-3. Cliquez sur **Planification**
-4. Ajustez le **jours d'ouverture** et **heure d'ouverture**.
-5. Définissez le **début** et **fin** heure
-
-**Conseil**  : Vous pouvez également modifier plusieurs jours d'ouverture depuis cet écran pour gagner du temps lors de la configuration d'horaires complexes.
+3. Cliquez sur **Planification**.
+4. Ajustez les **jours d'ouverture** et l'**heure d'ouverture**.
+5. Définissez l'heure de **début** et de **fin**.
 
 <figure><img src="../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
 
 6. Pour ajouter ou modifier les détails de quantité, cliquez sur le **symbole plus** situé en bas à droite.
-
-**Mettez à jour les détails d'inventaire.**
-
 7. Modifiez la **quantité initiale**.
 
 <figure><img src="../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
 
-8. Cliquez sur **Ajouter**
-9. Le dépôt a été créé avec succès
+8. Cliquez sur **Ajouter**.
+
+### Résultat
+
+Le dépôt a été créé avec succès.
 
 <figure><img src="../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
 
-## 5. Conseils de productivité
+## Exporter et importer des dépôts
 
-Pour gérer vos dépôts efficacement, surtout si vous avez un grand nombre d'emplacements à configurer, utilisez les outils d'action en masse.
-
-## 6. Import ou exportation en masse des dépôts
-
-Vous pouvez facilement gérer plusieurs entrées de dépôt à la fois en utilisant les fonctions d'importation et d'exportation.
+Utilisez les fonctions d'importation et d'exportation pour gérer plusieurs dépôts à la fois, surtout si vous avez un grand nombre d'emplacements à configurer.
 
 ### Exporter des dépôts
 
@@ -106,11 +84,23 @@ Vous pouvez facilement gérer plusieurs entrées de dépôt à la fois en utilis
 ### Importer des dépôts
 
 1. Cliquez sur le **menu Actions**.
-2. Cliquez sur **Importer**, puis sélectionnez Parcourir Excel pour choisir un fichier et l'importer, ou faites simplement glisser et déposer votre fichier dans la zone de téléchargement.
+2. Cliquez sur **Importer**.
+3. Sélectionnez **Parcourir Excel** pour choisir un fichier, ou faites glisser et déposez votre fichier dans la zone de téléchargement.
 
 <figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
 
+## Conseils
+
+{% hint style="info" %}
+**Modifiez plusieurs jours à la fois** : vous pouvez modifier plusieurs jours d'ouverture depuis la section **Planification** pour gagner du temps lors de la configuration d'horaires complexes.
+{% endhint %}
+
+{% hint style="info" %}
+**Utilisez l'export comme modèle** : exportez d'abord vos dépôts pour obtenir un modèle au bon format. Utilisez-le ensuite pour importer de nouveaux dépôts en masse.
+{% endhint %}
 
 ## Rubriques connexes
 
+* [Création d'une ressource](../resource-and-vehicle-management/creating-a-resource.md)
+* [Import des livraisons](import-of-deliveries.md)
 * [Dépôts consécutifs maximum (Contraintes)](https://nomadia-docs.gitbook.io/products/solver-constraints/fr/my-depots/max-consecutive-depots)

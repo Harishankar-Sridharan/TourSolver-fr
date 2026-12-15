@@ -1,29 +1,40 @@
-# 4. Quels navigateurs et systèmes sont compatibles avec TourSolver ?
+# Quels navigateurs et systèmes sont compatibles avec TourSolver ?
 
-TourSolver est compatible avec les éléments suivants :
+Vérifiez les navigateurs et les systèmes d’exploitation mobiles que vous pouvez utiliser avec TourSolver.
 
-* **Google Chrome**
-* **Mozilla Firefox**
-* **Microsoft Edge**
-* **Apple Safari**&#x20;
+## Avant de commencer
 
-Ci‑dessous une liste des versions de navigateurs qui ont été testées/validées avec TourSolver :
+* Vérifiez la version du navigateur que vous utilisez sur votre ordinateur.
+* Vérifiez la version du système d’exploitation des appareils mobiles de vos livreurs.
 
-* Google Chrome : version 142 et supérieure
-* Mozilla Firefox : version 145 et supérieure
-* Microsoft Edge : version 142 et supérieure
-* Apple Safari : version 26 et supérieure
+## Aperçu des fonctionnalités
 
-Les versions de navigateurs ci‑dessous ne sont pas testées ni compatibles avec TourSolver :
+TourSolver est compatible avec les navigateurs suivants : **Google Chrome**, **Mozilla Firefox**, **Microsoft Edge** et **Apple Safari**. L’application mobile est disponible sur **Android** et **iOS**.
+
+### Versions testées et validées
+
+| Plateforme | Versions |
+| ---------- | -------- |
+| Google Chrome | Version 142 et supérieure |
+| Mozilla Firefox | Version 145 et supérieure |
+| Microsoft Edge | Version 142 et supérieure |
+| Apple Safari | Version 26 et supérieure |
+| Android (application mobile) | Entre 8.0 et 15 |
+| iOS (application mobile) | 15.5 et supérieur |
+
+### Navigateurs non compatibles
+
+Les versions de navigateurs ci-dessous ne sont pas testées ni compatibles avec TourSolver :
 
 * Microsoft Internet Explorer 9, Microsoft Internet Explorer 10, Microsoft Internet Explorer 11
 
-#### Application mobile TourSolver
+## Conseils
 
-* **Android**
-* **iOS**
+{% hint style="info" %}
+**Utilisez une version validée** : utilisez l’une des versions testées pour bénéficier des meilleures performances et d’un accès complet aux fonctionnalités de TourSolver.
+{% endhint %}
 
-Voici la liste détaillée des versions des systèmes d'exploitation mobiles testées/validées avec TourSolver&#x20;
+## Rubriques connexes
 
-* Android : entre 8.0 et 15
-* iOS 15.5 et supérieur
+* [Processus d'inscription](../getting-started/signup-process.md)
+* [Quels pays sont couverts par TourSolver ?](which-countries-are-covered-by-toursolver.md)

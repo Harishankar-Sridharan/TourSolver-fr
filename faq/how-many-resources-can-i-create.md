@@ -1,4 +1,30 @@
-# 5. Combien de ressources puis-je créer ?
+# Combien de ressources puis-je créer ?
 
-* Dans le **version d'essai en libre-service de TourSolver**, vous pouvez créer et optimiser jusqu'à **5 ressources**.
-* Avec un **abonnement actif**, le nombre de ressources dépend de votre forfait d'abonnement. Vous pouvez consulter les détails de votre abonnement dans votre **compte administrateur** sous **Profil → Mon abonnement**.
+Découvrez combien de ressources votre compte TourSolver vous permet de créer.
+
+## Avant de commencer
+
+* Connectez-vous à **TourSolver** avec votre compte administrateur pour consulter les détails de votre abonnement.
+
+## Aperçu des fonctionnalités
+
+| Type de compte | Nombre de ressources |
+| -------------- | -------------------- |
+| **Version d’essai en libre-service de TourSolver** | Jusqu’à **5 ressources** à créer et à optimiser. |
+| **Abonnement actif** | Dépend de votre forfait d’abonnement. |
+
+## Consulter votre abonnement
+
+1. Connectez-vous à **TourSolver** avec votre compte administrateur.
+2. Accédez à **Profil** > **Mon abonnement**.
+
+## Conseils
+
+{% hint style="info" %}
+**Besoin de plus de ressources ?** : pour changer de forfait, consultez [Comment modifier mon abonnement ?](how-to-modify-my-subscription.md).
+{% endhint %}
+
+## Rubriques connexes
+
+* [Création d'une ressource](../resource-and-vehicle-management/creating-a-resource.md)
+* [Comment modifier mon abonnement ?](how-to-modify-my-subscription.md)

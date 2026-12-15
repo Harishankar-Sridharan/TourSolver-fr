@@ -1,10 +1,21 @@
-# 15. Comment obtenir une facture ?
+# Comment obtenir une facture ?
 
-Demandez votre facture à votre responsable de compte ou à l’équipe Sales Admin. Le menu **My invoices** (Mes factures) est disponible dans le menu du profil une fois votre compte passé à la version complète (TourSolver One). La fenêtre **Mon abonnement** affiche uniquement votre version, vos livreurs utilisés et votre date d’expiration, sans liste de factures.
+Demandez votre facture à votre responsable de compte ou à l’équipe Sales Admin.
+
+## Avant de commencer
+
+* Munissez-vous de l’identifiant de votre compte TourSolver.
+
+## Aperçu des fonctionnalités
+
+* **Menu My invoices** (Mes factures) : une fois votre compte passé d’un compte d’essai à la version complète (TourSolver One), le menu **My invoices** est disponible dans le menu du profil.
+* **Fenêtre Mon abonnement** : elle affiche uniquement votre version, vos livreurs utilisés et votre date d’expiration, sans liste de factures.
+* **Responsable de compte et équipe Sales Admin** : les contacts qui vous envoient vos factures.
+* **Fichier de facture** : vous recevez la facture au format PDF.
 
 ## Obtenir le menu My invoices : passer d’un compte d’essai à la version complète
 
-Pour obtenir le menu **My invoices** à partir d’un nouveau compte d’essai :
+Le menu **My invoices** est disponible dans le menu du profil une fois votre compte passé à la version complète (TourSolver One). Pour y accéder à partir d’un nouveau compte d’essai :
 
 1. Sur la page de connexion, cliquez sur **Sign up for free** (s’inscrire gratuitement).
 
@@ -35,3 +46,13 @@ Le menu du profil de cette capture provient d’un compte d’essai : il n’aff
    * Le nom de votre société et l’adresse e-mail de votre compte administrateur TourSolver.
    * La facture dont vous avez besoin, par exemple la période ou le numéro de facture.
 4. Ils vous envoient la facture au format PDF.
+
+## Conseils
+
+{% hint style="info" %}
+**Modifications de l’abonnement** : pour modifier votre forfait ou vos licences, voir [Comment modifier mon abonnement ?](how-to-modify-my-subscription.md).
+{% endhint %}
+
+## Rubriques connexes
+
+* [Comment modifier mon abonnement ?](how-to-modify-my-subscription.md)

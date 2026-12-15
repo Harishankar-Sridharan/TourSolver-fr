@@ -1,14 +1,26 @@
 # Création d'une ressource
 
-## 1. Introduction
+Définissez une ressource, comme un livreur, avec son lieu de départ, son véhicule, ses capacités, ses horaires de travail et ses jours de congé.
 
-Bienvenue ! Ce guide vous expliquera les étapes simples pour définir une Ressource, comme un membre du personnel de livraison ou un chauffeur, dans TourSolver. Notre objectif est de vous permettre de configurer vos collaborateurs avec précision et confiance, afin que le système puisse gérer efficacement l'attribution des véhicules, les horaires de travail et les congés.
+## Avant de commencer
 
-## 2. Configuration initiale
+* Connectez-vous à **TourSolver**.
+* Allez dans **Mes livreurs**.
+
+## Aperçu des fonctionnalités
+
+La création d'une ressource implique de remplir plusieurs onglets qui définissent comment le livreur opère, se déplace et quand il est disponible.
+
+* **Équipe** : Regroupe les ressources d'une agence. Chaque ressource est créée dans une équipe : vous créez donc d'abord l'équipe.
+* **Détails de la ressource (Informations générales)** : Identifie le livreur par son nom et définit son point de départ, appelé lieu de départ.
+* **Onglet Véhicules** : Définit le principal mode de déplacement du livreur, en sélectionnant le moyen de transport.
+* **Onglet Capacités des véhicules** : Définit ce que la ressource (ou le véhicule qui lui est attribué) peut transporter. Vous pouvez ajouter des capacités de véhicule pour garantir que les contraintes sont respectées lors de la planification.
+* **Onglets Temps de travail et Planification** : Définissent la disponibilité du livreur. Vous choisissez d'activer ou non la fonctionnalité de démarrage automatique, définissez les plages de travail et programmez les pauses déjeuner.
+* **Onglet Jours de congé** : Permet de programmer les dates pendant lesquelles la ressource est indisponible.
+
+## Créer une équipe
 
 Chaque ressource appartient à une équipe. Créez d’abord l’équipe, sauf si vous avez déjà l’équipe dont vous avez besoin.
-
-### Créer une équipe
 
 1. Allez dans **Mes livreurs**. La liste **Mes équipes** s’ouvre.
 2. Cliquez sur **Actions**, puis sur **Ajouter**.
@@ -17,110 +29,109 @@ Chaque ressource appartient à une équipe. Créez d’abord l’équipe, sauf s
 
 <figure><img src="../.gitbook/assets/ts-add-team.png" alt="Fenêtre Ajouter une équipe avec le nom de l’équipe et l’agence"><figcaption></figcaption></figure>
 
-### Commencer une nouvelle ressource
-
-Pour commencer à définir un nouveau profil de ressource :
+## Commencer une nouvelle ressource
 
 1. Dans **Mes livreurs**, cliquez sur l’icône **Ouvrir** au début de la ligne de l’équipe. Les ressources de l’équipe s’affichent.
 2. Cliquez sur **Actions**, puis sur **Ajouter**. Le formulaire d’ajout d’un livreur s’ouvre.
 
 <figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
-## 3. Explications des fonctionnalités et avantages
-
-* La création d'une ressource implique de remplir plusieurs onglets qui définissent comment votre employé opère, se déplace et quand il est disponible.
-* **Détails de la ressource (Informations générales**) : C'est ici que vous identifiez le membre du personnel par son nom et spécifiez son point de départ, appelé lieu de départ.
-* **Onglet Véhicules** : Ici vous définissez le principal mode de déplacement du membre du personnel en sélectionnant le moyen de transport.
-* **Onglet Capacités des véhicules** : Cette section est cruciale pour définir ce que la ressource (ou le véhicule qui lui est attribué) peut transporter. Vous pouvez ajouter des capacités de véhicule pour garantir que les contraintes sont respectées lors de la planification.
-* **Onglets Temps de travail et Planification** : Ces sections définissent la disponibilité du membre du personnel, y compris le choix d'activer ou non la fonctionnalité de démarrage automatique, la définition de plages de travail spécifiques et la programmation des pauses déjeuner.
-* **Onglet Jours de congé** : Cela vous permet de programmer des dates spécifiques pendant lesquelles la ressource sera indisponible
-
-💡 Astuce : Si vous avez un doute sur un champ ou une contrainte lors de la saisie des informations, vous pouvez survoler les icônes d'aide pour obtenir une clarification. Chaque info-bulle fournit une courte explication de ce que contrôle cette contrainte.
-
-## 4. Création de la ressource
-
-Suivez ces étapes pour créer et définir avec succès votre nouveau membre du personnel de livraison ou chauffeur.
+## Créer la ressource
 
 1. Entrez le **nom complet de la ressource**.
-2. Entrez le **lieu de départ** (où la ressource commence son service).
+2. Entrez le **lieu de départ**, où la ressource commence son service.
 
 <figure><img src="../.gitbook/assets/msedge_InqI8ENHTD.png" alt=""><figcaption></figcaption></figure>
 
-3. Allez à la **onglet Véhicules.**
-4. Sélectionnez le **moyen de transport** (par ex., voiture, vélo, camion).
+3. Allez dans l'onglet **Véhicules**.
+4. Sélectionnez le **moyen de transport**, par exemple voiture, vélo ou camion.
 
 <figure><img src="../.gitbook/assets/msedge_iljaCfTK1s.png" alt=""><figcaption></figcaption></figure>
 
-5. Allez à la **onglet Temps de travail.**
-6. Sélectionnez si vous souhaitez que la fonctionnalité de démarrage automatique soit active (oui ou non).
+5. Allez dans l'onglet **Temps de travail**.
+6. Indiquez si la fonctionnalité de démarrage automatique est active (oui ou non).
 
 <figure><img src="../.gitbook/assets/LQ0RG32TR2.png" alt=""><figcaption></figcaption></figure>
 
-### Définir les capacités du véhicule
+## Définir les capacités du véhicule
 
-Si votre ressource transporte des marchandises, vous devez définir ses limites de capacité :
+Si votre ressource transporte des marchandises, définissez ses limites de capacité.
 
-1. Allez à la **onglet Capacités des véhicules**.
-2. Cliquez sur le symbole plus **(+)** situé dans le coin inférieur.
+1. Allez dans l'onglet **Capacités des véhicules**.
+2. Cliquez sur le symbole **plus (+)** situé dans le coin inférieur.
 3. Ajoutez les capacités de véhicule nécessaires dans les champs disponibles.
 
 <figure><img src="../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-**Pour supprimer un emplacement de capacité :** Si vous devez supprimer une entrée de capacité, cliquez sur l'icône de suppression située du côté droit.
+Pour supprimer un emplacement de capacité, cliquez sur l'icône de **suppression** située sur le côté droit.
 
-### Gérer les horaires de travail (Planification)
+## Gérer les horaires de travail
 
-L'onglet Planification vous permet de définir les plages de travail spécifiques et les pauses pour la ressource.
+L'onglet **Planification** définit les plages de travail et les pauses de la ressource.
 
-#### Pour ajouter/modifier des plages de travail :
+### Ajouter ou modifier des plages de travail
 
-1. Allez à la **onglet Planification**.
-2. Cliquez sur le **plage de travail**.
-3. Cliquez sur l' **modifier la plage** .
-4. Ajoutez les horaires de travail spécifiques et cliquez **modifier**.
+1. Allez dans l'onglet **Planification**.
+2. Cliquez sur la **plage de travail**.
+3. Cliquez sur le bouton **modifier la plage**.
+4. Ajoutez les horaires de travail, puis cliquez sur **Modifier**.
 
 <figure><img src="../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-#### Pour gérer les pauses déjeuner :
+### Gérer les pauses déjeuner
 
-1. Pour modifier la plage de travail correspondant à la pause déjeuner existante, cliquez sur modifier **pause déjeuner**.
-2. Ajoutez la **durée de la pause déjeuner.**
-3. Cliquez sur **modifier** pour enregistrer les modifications de la plage de travail de la pause déjeuner.
+1. Pour modifier la plage de travail correspondant à la pause déjeuner existante, cliquez sur **modifier la pause déjeuner**.
+2. Ajoutez la **durée de la pause déjeuner**.
+3. Cliquez sur **Modifier** pour enregistrer les modifications de la plage de travail de la pause déjeuner.
 4. Pour supprimer une plage de pause déjeuner, cliquez sur **supprimer la pause déjeuner**.
 
 <figure><img src="../.gitbook/assets/image (3) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-### Ajouter des jours de congé
+## Ajouter des jours de congé
 
-Utilisez l'onglet Jours de congé pour planifier les temps de repos planifiés :
+Utilisez l'onglet **Jours de congé** pour planifier les temps de repos prévus.
 
-1. Allez à la **Jours de congé** onglet.
-2. Cliquez sur l'icône plus **(+)** sur le côté droit pour ajouter une nouvelle entrée.
-3. Ajoutez les horaires requis (date de début/date de fin) pendant lesquels la ressource sera en congé.
-4. Cliquez sur **ajouter** icône pour enregistrer l'entrée.
-
-⚠ **Avertissement** : Lors de la définition des jours de congé, assurez-vous que la "Date de fin" (la date de fin) est supérieure (postérieure) à la "Date de début" (la date de début).
+1. Allez dans l'onglet **Jours de congé**.
+2. Cliquez sur l'icône **plus (+)** sur le côté droit pour ajouter une entrée.
+3. Ajoutez la **date de début** et la **date de fin** du congé.
+4. Cliquez sur l'icône **ajouter** pour enregistrer l'entrée.
 
 <figure><img src="../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
-### Finalisation de la création de la ressource
+{% hint style="warning" %}
+**Dates** : Assurez-vous que la **Date de fin** est postérieure à la **Date de début**.
+{% endhint %}
 
-1. Une fois que vous avez rempli tous les détails nécessaires dans les différents onglets. Cliquez sur **Ajouter**.
-2. La ressource sera créée avec succès.
+## Finaliser la création de la ressource
+
+1. Une fois que vous avez rempli les détails dans tous les onglets, cliquez sur **Ajouter**.
+
+### Résultat
+
+La ressource est créée avec succès.
 
 <figure><img src="../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
 
-## 5. Conseils de productivité
+## Conseils
 
-Ces conseils vous aideront à gérer les horaires et les contraintes rapidement et efficacement :
-
-* **Comprendre les contraintes** : Si vous ne savez pas ce que contrôle un paramètre spécifique, utilisez toujours les icônes d'aide en les survolant pour obtenir une brève explication.
+{% hint style="info" %}
+**Comprendre les contraintes** : Si vous avez un doute sur un champ ou une contrainte, survolez les icônes d'aide pour obtenir une courte explication de ce qu'il contrôle.
+{% endhint %}
 
 <figure><img src="../.gitbook/assets/msedge_R78ilmq1wK.png" alt=""><figcaption></figcaption></figure>
 
-* **Dupliquer rapidement des plages de travail** : Si une ressource a plusieurs plages de travail identiques, vous pouvez gagner du temps en cliquant sur l'option dupliquer la plage de travail puis sur dupliquer pour ajouter rapidement une copie.
+{% hint style="info" %}
+**Dupliquer rapidement des plages de travail** : Si une ressource a plusieurs plages de travail identiques, cliquez sur l'option dupliquer la plage de travail, puis sur **Dupliquer** pour ajouter une copie.
+{% endhint %}
 
 <figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
-* **Gérer la capacité** : N'oubliez pas que vous pouvez toujours supprimer les capacités de véhicule indésirables en cliquant sur l'icône de suppression située à droite de l'entrée.
-* <br>
+{% hint style="info" %}
+**Gérer la capacité** : Vous pouvez supprimer une capacité de véhicule indésirable avec l'icône de suppression située à droite de l'entrée.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Modifier une ressource et les contraintes associées](modifying-a-resource-and-associated-constraints.md)
+* [Renommer une quantité d'un véhicule](rename-a-quantity-of-a-vehicle.md)
+* [Créer et modifier un utilisateur](../import-and-data-setup/create-and-modify-a-user.md)

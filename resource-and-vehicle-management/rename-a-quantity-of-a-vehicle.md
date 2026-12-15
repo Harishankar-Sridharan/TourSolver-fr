@@ -1,64 +1,69 @@
 # Renommer une quantité d'un véhicule
 
-## 1. Introduction
+Personnalisez les noms des quantités de véhicule, afin que votre terminologie soit claire et cohérente lors de l'affichage des capacités des véhicules et de l'importation des livraisons.
 
-Renommer une quantité de véhicule vous aide à personnaliser la terminologie de votre système. En changeant ces noms, vous assurez la clarté et la cohérence lors de l'affichage des capacités des véhicules et de l'importation de nouvelles informations de livraison. Vous apprenez comment renommer avec succès la quantité d'un véhicule.
+## Avant de commencer
 
-## 2. Configuration initiale
+* Connectez-vous à **TourSolver**.
+* Ayez accès à **Configuration**.
 
-Aller à _**Configuration → Ressources → Véhicules**_**&#x20;et renommez le champ Quantité** pour refléter votre libellé préféré
+## Aperçu des fonctionnalités
 
-## 3. Explications des fonctionnalités et avantages
+La personnalisation des noms des quantités affiche vos propres noms à deux endroits :
 
-La possibilité de personnaliser les noms des quantités offre un avantage important en affichant les noms définis par l'utilisateur dans deux zones clés :
+* **Affichage de la capacité du véhicule** : Après le renommage, les nouveaux noms sont visibles dans les détails de capacité d'un véhicule. Vous pouvez vérifier rapidement les limites de capacité attribuées à votre flotte.
+* **Écran d'importation des livraisons** : Les nouveaux noms s'affichent lorsque vous importez des livraisons. Ils apparaissent lorsque vous sélectionnez **Afficher tout** sous la section quantité pendant l'importation, ce qui garantit un mappage correct des données.
 
-* **Affichage de la capacité du véhicule** : Après le renommage, les nouveaux noms sont visibles lorsque vous consultez les détails de capacité d'un véhicule. Cela vous permet de vérifier rapidement quelles limitations de capacité sont attribuées à votre flotte.
-* **Écran d'importation des livraisons** : Les nouveaux noms s'affichent lorsque vous importez de nouvelles livraisons. Plus précisément, ils apparaissent lorsque vous sélectionnez Afficher tout sous la section quantité pendant le processus d'importation, garantissant un mappage correct des données.
+## Renommer une quantité de véhicule
 
-## 4. Renommer une quantité de véhicule
-
-Suivez ces étapes simples pour mettre à jour les noms des quantités dans votre système :
-
-1. **Accéder à la configuration**
-2. **Naviguer vers Personnaliser les noms des quantités**
+1. Accédez à **Configuration** (_Configuration → Ressources → Véhicules_).
+2. Ouvrez **Personnaliser les noms des quantités**.
 
 <figure><img src="../.gitbook/assets/msedge_jQ19pSbbDk.png" alt=""><figcaption></figcaption></figure>
 
-3. **Renommer la quantité**
-4. **Enregistrez vos modifications**
+3. Renommez la quantité pour refléter votre libellé préféré.
+4. Enregistrez vos modifications.
 
 <figure><img src="../.gitbook/assets/ResourceandVehicleManagement-RenameaQuantityofaVehicle_timestamp_0_to_31–0_to_36.gif" alt=""><figcaption></figcaption></figure>
 
+## Vérifier les nouveaux noms dans les capacités des véhicules
 
-
-## 5. Vérifier les nouveaux noms dans les capacités des véhicules
-
-1. **Aller à Mes livreurs**
-2. **Modifier un véhicule**
+1. Allez dans **Mes livreurs**.
+2. Modifiez un véhicule.
 
 <figure><img src="../.gitbook/assets/ResourceandVehicleManagement-RenameaQuantityofaVehicle_timestamp_0_to_53–0_to_58.gif" alt=""><figcaption></figcaption></figure>
 
-3. **Afficher les capacités du véhicule**
-4. **Confirmer le nom**
+3. Affichez les capacités du véhicule.
+4. Confirmez le nouveau nom.
 
 <figure><img src="../.gitbook/assets/ResourceandVehicleManagement-RenameaQuantityofaVehicle_timestamp_0_to_59–1_to_02.gif" alt=""><figcaption></figcaption></figure>
 
-## 6. Vérifier les nouveaux noms lors de l'importation des livraisons
+## Vérifier les nouveaux noms lors de l'importation des livraisons
 
-Les quantités renommées sont également visibles lorsque vous importez des livraisons :
-
-1. **Aller à Mes livraisons**
-2. **Commencer l'importation**
-3. **Traiter les champs d'adresse inconnus**
-4. **Afficher toutes les quantités**
-5. **Confirmer le nouveau nom**
+1. Allez dans **Mes livraisons**.
+2. Commencez l'importation.
+3. Traitez les champs inconnus.
+4. Sélectionnez **Afficher tout** dans les quantités.
+5. Confirmez le nouveau nom.
 
 <figure><img src="../.gitbook/assets/ResourceandVehicleManagement-RenameaQuantityofaVehicle_timestamp_1_to_29–1_to_32.gif" alt=""><figcaption></figcaption></figure>
 
-## 7. Conseils de productivité
+## Conseils
 
-* **Conseil** : La vérification immédiate est essentielle.&#x20;
-* Après avoir enregistré votre quantité renommée, prenez un moment pour vérifier immédiatement la modification à la fois dans les capacités des véhicules et en contrôlant une importation de livraison en attente. Cela garantit que vos changements se sont correctement propagés dans le système.
-* **Conseil** : Restez simple&#x20;
-* Utilisez des noms clairs et concis qui sont faciles à comprendre pour tous les membres de votre équipe. Étant donné que le nouveau nom s'affichera dans plusieurs zones, choisir un langage accessible évite toute confusion.
-* **Avertissement** : Assurez-vous d'avoir mis à jour tous les champs nécessaires avant de cliquer sur Enregistrer afin d'éviter d'avoir à revenir plusieurs fois au menu de personnalisation.
+{% hint style="info" %}
+**Vérifiez immédiatement** : Après avoir enregistré la quantité renommée, vérifiez la modification dans les capacités des véhicules et dans une importation de livraison en attente. Cela garantit que le changement s'applique dans tout le système.
+{% endhint %}
+
+{% hint style="info" %}
+**Restez simple** : Utilisez des noms clairs et concis, faciles à comprendre pour tous les membres de votre équipe. Le nouveau nom s'affiche à plusieurs endroits : un langage accessible évite toute confusion.
+{% endhint %}
+
+{% hint style="warning" %}
+**Avant d'enregistrer** : Mettez à jour tous les champs nécessaires avant de cliquer sur **Enregistrer**, afin d'éviter de revenir plusieurs fois au menu de personnalisation.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Création d'une ressource](creating-a-resource.md)
+* [Modifier une ressource et les contraintes associées](modifying-a-resource-and-associated-constraints.md)
+* [Import des livraisons](../import-and-data-setup/import-of-deliveries.md)

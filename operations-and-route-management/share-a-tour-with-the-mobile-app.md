@@ -1,72 +1,75 @@
 # Partager une tournée avec l'application mobile
 
-## 1. Introduction
+Exportez un itinéraire planifié vers l'application mobile utilisée par votre équipe sur le terrain, afin que les utilisateurs mobiles reçoivent un e-mail ou un SMS contenant la tournée partagée et ses livraisons associées.
 
-Ce guide vous explique le processus d'export d'un itinéraire planifié vers l'application mobile utilisée par votre équipe sur le terrain. Ce processus garantit que les utilisateurs mobiles reçoivent un courrier électronique ou un SMS contenant la tournée partagée et ses livraisons associées.
+## Avant de commencer
 
-## 2. Configuration initiale
+* Connectez-vous à **TourSolver**.
+* Optimisez vos livraisons afin de disposer d'un itinéraire terminé. Consultez [Optimiser vos livraisons](optimize-your-deliveries.md).
+* Ouvrez la section **Optimisation**.
 
-Pour partager une tournée avec succès, vous devez d'abord accéder à la section d'optimisation et sélectionner un itinéraire terminé.
+## Aperçu des fonctionnalités
 
-| Type de compte      | Notification envoyée   | Contenu envoyé                                                                                          |
-| ------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------- |
-| **Version d'essai** | Notification SMS       | Lien pour télécharger l'application mobile                                                              |
+* **Transfert d'itinéraire fluide** : Transfère un itinéraire optimisé (tournée) directement sur l'appareil mobile où il est nécessaire.
+* **Partage spécifique à une date** : Contrôle la plage de dates pendant laquelle la tournée est active et accessible dans l'application mobile. Partager une tournée pour une plage de dates spécifique (par exemple une durée de 1 jour) confirme quelles livraisons doivent être effectuées aux dates sélectionnées.
+* **Retour de confirmation** : Indique le nombre de livraisons partagées et le nombre de notifications envoyées aux utilisateurs mobiles.
+
+### Notifications
+
+La notification envoyée dépend de votre type de compte.
+
+| Type de compte | Notification envoyée | Contenu envoyé |
+| -------------- | -------------------- | -------------- |
+| **Version d'essai** | Notification SMS | Lien pour télécharger l'application mobile |
 | **Version abonnée** | E-mail de notification | Notification à tous les utilisateurs de l'application mobile sélectionnés que la tournée a été partagée |
-
-## 3. Explications des fonctionnalités avec avantages
-
-Le **Partager avec l'application mobile** fonctionnalité essentielle pour connecter vos efforts de planification à l'exécution sur le terrain.
-
-* **Transfert d'itinéraire fluide :** Transférez facilement des itinéraires complexes et optimisés (tournées) directement sur l'appareil mobile où ils sont nécessaires.
-* **Partage spécifique à une date :** Vous pouvez contrôler la plage de dates exacte pendant laquelle la tournée est active et accessible sur l'application mobile. Partager une tournée pour une plage de dates spécifique (par ex. durée de 1 jour) confirme exactement quelles livraisons doivent être effectuées à la/aux date(s) sélectionnée(s).
-* **Retour de confirmation :** Le système fournit un retour clair sur le nombre de livraisons partagées et sur le nombre de notifications envoyées aux utilisateurs mobiles.
-
-## 4. Comprendre les notifications
-
-Après avoir partagé la tournée, le système détermine comment les notifications sont délivrées en fonction de vos paramètres de compte.
 
 <figure><img src="../.gitbook/assets/OperationsandRoutemanagement-ShareaTourwiththeMobileApp_timestamp_1_to_06–1_to_16.gif" alt=""><figcaption></figcaption></figure>
 
+## Partager une tournée optimisée
 
-
-## 5. Partager une tournée
-
-Suivez ces étapes détaillées pour partager avec succès votre itinéraire optimisé avec vos utilisateurs mobiles.
-
-### Exporter et partager une tournée optimisée
-
-1. Cliquez sur **Optimisation**
+1. Cliquez sur **Optimisation**.
 
 <figure><img src="../.gitbook/assets/OperationsandRoutemanagement-ShareaTourwiththeMobileApp_timestamp_0_to_09–0_to_15.gif" alt=""><figcaption></figcaption></figure>
 
-2. Choisissez le **itinéraire souhaité** dans la liste
+2. Choisissez l'**itinéraire** souhaité dans la liste.
 
 <figure><img src="../.gitbook/assets/OperationsandRoutemanagement-ShareaTourwiththeMobileApp_timestamp_0_to_15–0_to_21.gif" alt=""><figcaption></figcaption></figure>
 
-3. Cliquez sur **Exporter** et cliquez sur **Partager avec l'application mobile**
+3. Cliquez sur **Exporter**, puis sur **Partager avec l'application mobile**.
 
 <figure><img src="../.gitbook/assets/OperationsandRoutemanagement-ShareaTourwiththeMobileApp_timestamp_0_to_21–0_to_26.gif" alt=""><figcaption></figcaption></figure>
 
-4. **Définir la date de début (Date de début) :** Saisissez la date de début à partir de laquelle vous souhaitez que la tournée soit partagée.
-5. Choisissez un **Date de début souhaitée**
-6. **Définir la date de fin (Date de fin) :** Choisissez un "**à la date**".
+4. Saisissez la **Date de début**, à partir de laquelle vous souhaitez que la tournée soit partagée.
+5. Choisissez la **date de début souhaitée**.
+6. Choisissez une **Date de fin**.
 
 <figure><img src="../.gitbook/assets/OperationsandRoutemanagement-ShareaTourwiththeMobileApp_timestamp_0_to_39.png" alt=""><figcaption></figcaption></figure>
 
-**Remarque**: La durée standard sera de 1 jour, mais vous pouvez ajuster la "date de fin" si nécessaire pour créer des itinéraires sur plusieurs jours.\
-Interface de sélection de date affichant Date de début, Date de fin et Durée (1 jour)
+{% hint style="info" %}
+**Durée** : La durée standard est de 1 jour. Vous pouvez ajuster la **Date de fin** pour créer des itinéraires sur plusieurs jours. La sélection de date affiche **Date de début**, **Date de fin** et **Durée (1 jour)**.
+{% endhint %}
 
 <figure><img src="../.gitbook/assets/OperationsandRoutemanagement-ShareaTourwiththeMobileApp_timestamp_0_to_39 (1).png" alt=""><figcaption></figcaption></figure>
 
-7. **Examiner la notification (Essai/Abonné) :** Lisez la notification de confirmation affichée en fonction de si vous utilisez une version d'essai ou une version abonnée.
-8. Cliquez sur **Envoyer**
+7. Lisez la notification de confirmation affichée pour votre version d'essai ou abonnée.
+8. Cliquez sur **Envoyer**.
 
 <figure><img src="../.gitbook/assets/OperationsandRoutemanagement-ShareaTourwiththeMobileApp_timestamp_1_to_16–1_to_25.gif" alt=""><figcaption></figcaption></figure>
 
-&#x20; **Résultat attendu**: Pop-up de confirmation finale montrant les détails des livraisons partagées et des e-mails envoyés
+### Résultat
+
+Une pop-up de confirmation finale affiche les détails des livraisons partagées et des e-mails envoyés.
 
 <figure><img src="../.gitbook/assets/msedge_Jxfjs2FcXf.png" alt=""><figcaption></figcaption></figure>
 
-## 6. Astuce de productivité
+## Conseils
 
-* **Astuce : Vérifiez le nombre de livraisons :** Faites toujours attention à la notification finale qui apparaît lorsque vous cliquez sur **envoyer.** Ce message confirme exactement combien de livraisons sont incluses dans la tournée que vous partagez et combien d'e-mails sont envoyés à vos utilisateurs mobiles.
+{% hint style="info" %}
+**Vérifiez le nombre de livraisons** : Lisez la notification finale qui apparaît lorsque vous cliquez sur **Envoyer**. Elle confirme combien de livraisons sont incluses dans la tournée partagée et combien d'e-mails sont envoyés à vos utilisateurs mobiles.
+{% endhint %}
+
+## Rubriques connexes
+
+* [Optimiser vos livraisons](optimize-your-deliveries.md)
+* [Exporter mes itinéraires](export-my-routes.md)
+* [Comment géolocaliser mes livreurs](how-do-i-geolocate-my-delivery-people.md)
