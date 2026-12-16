@@ -17,6 +17,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Affecter des tournées](../simulation/simulation-routes-assign.md) | Simulation | Cette page explique comment affecter les tournées sélectionnées. |
 | [Afficher la carte](../simulation/simulation-map.md) | Simulation | Cette page explique comment utiliser le panneau Carte pour voir où se trouvent vos livraisons et vos tournées. |
 | [Afficher une tournée](../simulation/simulation-routes-view-route.md) | Simulation | Cette page explique comment ouvrir une tournée pour voir ses arrêts, ses horaires et ses totaux. |
+| [Agrandir ou réduire la vue Gantt](../operations-and-route-management/expand-or-compress-the-gantt-view.md) | Opérations et gestion des tournées | Masquez en un clic les colonnes Date et Livreur d’un tableau des tournées, pour que l’axe du temps occupe toute la largeur et que vous lisiez l’horaire de chaque arrêt. |
 | [Ajouter depuis les clients](../simulation/simulation-deliveries-add-from-customers.md) | Simulation | Cette page explique comment ajouter des livraisons à une simulation à partir de votre liste de clients. |
 | [Ajouter des rendez-vous à replanifier](../simulation/simulation-deliveries-add-appointments-to-reschedule.md) | Simulation | Cette page explique comment ajouter à une simulation les rendez-vous qui doivent être replanifiés. |
 | [Ajouter un fichier de livraisons](../simulation/simulation-deliveries-add-file-of-deliveries.md) | Simulation | Cette page explique comment importer un fichier de livraisons dans une simulation. |
@@ -64,6 +65,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | -------- | ------- | ------------------------------- |
 | [Démarrer les tournées depuis un dépôt avancé](../operations-and-route-management/start-routes-from-a-forward-depot.md) | Opérations et gestion des tournées | Créez un dépôt avancé proche de la zone de livraison et faites-en le point de départ des tournées de vos ressources. |
 | [Déplacer une visite vers une autre tournée](../simulation/simulation-routes-move-visit.md) | Simulation | Cette page explique comment déplacer une visite d’une tournée vers une autre avec Affecter des livraisons. |
+| [Dernières mises à jour](../latest-updates/README.md) | Dernières mises à jour | Retrouvez les nouvelles fonctionnalités de chaque version de TourSolver. |
 | [Désaffecter des livraisons](../simulation/simulation-deliveries-unassign.md) | Simulation | Cette page explique comment retirer les livraisons sélectionnées des tournées auxquelles elles sont affectées. |
 | [Désaffecter des tournées](../simulation/simulation-routes-unassign.md) | Simulation | Cette page explique comment supprimer l’affectation des tournées sélectionnées. |
 | [Diagnostiquer les visites non planifiées et les tournées incohérentes](../operations-and-route-management/diagnose-unplanned-visits-and-inconsistent-routes.md) | Opérations et gestion des tournées | Découvrez pourquoi certaines visites ne sont pas planifiées ou pourquoi les tournées semblent incohérentes, et vérifiez les contraintes des visites et des ressources à l’origine des problèmes les plus fréquents. |
@@ -186,6 +188,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | -------- | ------- | ------------------------------- |
 | [Verrouiller et déverrouiller des livraisons](../simulation/simulation-deliveries-lock-unlock.md) | Simulation | Cette page explique comment verrouiller des livraisons pour les conserver en l’état, et comment les déverrouiller à nouveau. |
 | [Verrouiller et déverrouiller des tournées](../simulation/simulation-routes-lock-unlock.md) | Simulation | Cette page explique comment verrouiller des tournées pour les conserver en l’état, et comment les déverrouiller à nouveau. |
+| [Version d’hiver 2027](../latest-updates/winter-release-2027.md) | Dernières mises à jour | Découvrez les nouvelles fonctionnalités de la version d’hiver 2027 et ouvrez le guide de chacune d’elles. |
 
 ## Rubriques connexes
 

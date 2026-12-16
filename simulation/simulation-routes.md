@@ -37,6 +37,7 @@ Chaque tournée a sa propre couleur, que vous voyez également sur la carte et d
 * [Verrouiller et déverrouiller des tournées](simulation-routes-lock-unlock.md) : conservez les tournées en l’état, ou rendez-les à nouveau modifiables.
 * [Supprimer des tournées](simulation-routes-delete.md) : retirez les tournées sélectionnées de la simulation.
 * [Personnaliser la liste des tournées](simulation-routes-customize-list.md) : choisissez les colonnes et modifiez les couleurs des tournées.
+* [Agrandir ou réduire la vue Gantt](../operations-and-route-management/expand-or-compress-the-gantt-view.md) : masquez les colonnes Date et Livreur pour donner plus de place à la frise chronologique.
 
 ## Résultat
 

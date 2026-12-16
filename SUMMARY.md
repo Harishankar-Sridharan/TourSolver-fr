@@ -7,6 +7,8 @@
 * [Premiers pas](getting-started/README.md)
   * [Processus d'inscription](getting-started/signup-process.md)
   * [Se connecter à TourSolver](getting-started/log-in-to-toursolver.md)
+* [Dernières mises à jour](latest-updates/README.md)
+  * [Version d’hiver 2027](latest-updates/winter-release-2027.md)
 
 ## Guide de l’administrateur
 
@@ -37,6 +39,7 @@
   * [Démarrer les tournées depuis un dépôt avancé](operations-and-route-management/start-routes-from-a-forward-depot.md)
   * [Optimiser sur plusieurs semaines avec des fréquences](operations-and-route-management/optimize-over-several-weeks-with-frequencies.md)
   * [Modifier les tournées manuellement : réordonner, verrouiller et annuler](operations-and-route-management/edit-routes-manually-reorder-lock-and-undo.md)
+  * [Agrandir ou réduire la vue Gantt](operations-and-route-management/expand-or-compress-the-gantt-view.md)
   * [Affecter des secteurs (sectorisation)](operations-and-route-management/assign-territories-sectorization.md)
   * [Créer un tableau de bord de suivi](operations-and-route-management/create-a-monitoring-dashboard.md)
 * [Simulation](simulation/simulation.md)

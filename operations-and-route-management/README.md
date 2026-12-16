@@ -18,6 +18,7 @@ Utilisez les pages de cette section pour optimiser vos livraisons, partager vos 
 * **Planifier les rechargements, le multi-dépôt et les tournées avec nuitées** : définissez les rechargements et les déchargements, plusieurs dépôts et des tournées avec nuitées.
 * **Optimiser sur plusieurs semaines avec des fréquences** : planifiez des visites qui se répètent sur plusieurs semaines ou plusieurs mois.
 * **Modifier les tournées manuellement : réordonner, verrouiller et annuler** : modifiez vos tournées après l’optimisation et affectez des visites manuellement.
+* **Agrandir ou réduire la vue Gantt** : masquez en un clic les colonnes Date et Livreur pour donner plus de place à la frise chronologique du tableau des tournées.
 * **Affecter des secteurs (sectorisation)** : créez des secteurs équilibrés et affectez une ressource à chaque secteur.
 * **Créer un tableau de bord de suivi** : créez un tableau de bord avec les indicateurs que vous souhaitez suivre.
 
@@ -33,6 +34,7 @@ Utilisez les pages de cette section pour optimiser vos livraisons, partager vos 
 * [Démarrer les tournées depuis un dépôt avancé](start-routes-from-a-forward-depot.md)
 * [Optimiser sur plusieurs semaines avec des fréquences](optimize-over-several-weeks-with-frequencies.md)
 * [Modifier les tournées manuellement : réordonner, verrouiller et annuler](edit-routes-manually-reorder-lock-and-undo.md)
+* [Agrandir ou réduire la vue Gantt](expand-or-compress-the-gantt-view.md)
 * [Affecter des secteurs (sectorisation)](assign-territories-sectorization.md)
 * [Créer un tableau de bord de suivi](create-a-monitoring-dashboard.md)
 

@@ -43,6 +43,7 @@ Aucune installation n’est nécessaire : TourSolver fonctionne dans votre navig
 | Section | Ce que vous trouverez |
 | ------- | --------------------- |
 | [Premiers pas](getting-started/README.md) | Créez votre compte TourSolver et découvrez ce que vous pouvez faire avec la plateforme. |
+| [Dernières mises à jour](latest-updates/README.md) | Les nouvelles fonctionnalités de chaque version de TourSolver, comme la version d’hiver 2027. |
 
 ### Guide de l’administrateur
 
@@ -84,6 +85,8 @@ Aucune installation n’est nécessaire : TourSolver fonctionne dans votre navig
 | Créer une ressource | [Création d'une ressource](resource-and-vehicle-management/creating-a-resource.md) |
 | Optimiser mes livraisons | [Optimiser vos livraisons](operations-and-route-management/optimize-your-deliveries.md) |
 | Modifier les tournées à la main | [Modifier les tournées manuellement : réordonner, verrouiller et annuler](operations-and-route-management/edit-routes-manually-reorder-lock-and-undo.md) |
+| Donner plus de place à la frise Gantt | [Agrandir ou réduire la vue Gantt](operations-and-route-management/expand-or-compress-the-gantt-view.md) |
+| Découvrir les nouveautés de TourSolver | [Version d’hiver 2027](latest-updates/winter-release-2027.md) |
 | Comprendre pourquoi des visites ne sont pas planifiées | [Diagnostiquer les visites non planifiées et les tournées incohérentes](operations-and-route-management/diagnose-unplanned-visits-and-inconsistent-routes.md) et [23. Pourquoi aucune visite n’est-elle planifiée après l’optimisation ?](faq/why-are-no-visits-planned-after-the-optimization.md) |
 | Envoyer les tournées sur le téléphone de mes chauffeurs | [Partager une tournée avec l'application mobile](operations-and-route-management/share-a-tour-with-the-mobile-app.md) |
 | Exporter mes tournées | [Exporter mes itinéraires](operations-and-route-management/export-my-routes.md) |
