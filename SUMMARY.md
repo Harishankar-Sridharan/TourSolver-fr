@@ -41,6 +41,7 @@
   * [Modifier les tournées manuellement : réordonner, verrouiller et annuler](operations-and-route-management/edit-routes-manually-reorder-lock-and-undo.md)
   * [Agrandir ou réduire la vue Gantt](operations-and-route-management/expand-or-compress-the-gantt-view.md)
   * [Dispositions d’espace de travail personnalisées](operations-and-route-management/custom-workspace-layouts.md)
+  * [Modifier les véhicules depuis une simulation](operations-and-route-management/edit-vehicles-from-a-simulation.md)
   * [Affecter des secteurs (sectorisation)](operations-and-route-management/assign-territories-sectorization.md)
   * [Créer un tableau de bord de suivi](operations-and-route-management/create-a-monitoring-dashboard.md)
 * [Simulation](simulation/simulation.md)
