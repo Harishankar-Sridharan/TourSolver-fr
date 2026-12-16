@@ -69,6 +69,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Désaffecter des livraisons](../simulation/simulation-deliveries-unassign.md) | Simulation | Cette page explique comment retirer les livraisons sélectionnées des tournées auxquelles elles sont affectées. |
 | [Désaffecter des tournées](../simulation/simulation-routes-unassign.md) | Simulation | Cette page explique comment supprimer l’affectation des tournées sélectionnées. |
 | [Diagnostiquer les visites non planifiées et les tournées incohérentes](../operations-and-route-management/diagnose-unplanned-visits-and-inconsistent-routes.md) | Opérations et gestion des tournées | Découvrez pourquoi certaines visites ne sont pas planifiées ou pourquoi les tournées semblent incohérentes, et vérifiez les contraintes des visites et des ressources à l’origine des problèmes les plus fréquents. |
+| [Dispositions d’espace de travail personnalisées](../operations-and-route-management/custom-workspace-layouts.md) | Opérations et gestion des tournées | Enregistrez la disposition de vos panneaux sous un nom, changez de disposition en un clic, définissez une disposition par défaut et partagez une disposition avec toute votre équipe. |
 
 ## E
 

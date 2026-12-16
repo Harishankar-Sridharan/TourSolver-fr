@@ -1,14 +1,16 @@
 # Version d’hiver 2027
 
-La version d’hiver 2027 rend vos tableaux des tournées plus faciles à lire. Parmi les nouveautés : un bouton qui agrandit en un clic la vue Gantt des tableaux des tournées, pour que l’axe du temps occupe toute la largeur du tableau, et votre choix est mémorisé pour la fois suivante.
+La version d’hiver 2027 rend vos tableaux des tournées et votre espace de travail plus faciles à utiliser. Parmi les nouveautés : un bouton qui agrandit en un clic la vue Gantt des tableaux des tournées, pour que l’axe du temps occupe toute la largeur du tableau, avec un choix mémorisé pour la fois suivante, et des dispositions d’espace de travail personnalisées que vous enregistrez une fois, changez en un clic et partagez avec votre équipe.
 
 Utilisez le tableau ci-dessous pour ouvrir le guide de chaque nouvelle fonctionnalité.
 
 | N° | Section | Navigation |
 | --- | ------- | ---------- |
 | 1   | Opérations et gestion des tournées | [Opérations et gestion des tournées > Agrandir ou réduire la vue Gantt](../operations-and-route-management/expand-or-compress-the-gantt-view.md) |
+| 2   | Opérations et gestion des tournées | [Opérations et gestion des tournées > Dispositions d’espace de travail personnalisées](../operations-and-route-management/custom-workspace-layouts.md) |
 
 ## Rubriques connexes
 
 * [Dernières mises à jour](README.md)
 * [Agrandir ou réduire la vue Gantt](../operations-and-route-management/expand-or-compress-the-gantt-view.md)
+* [Dispositions d’espace de travail personnalisées](../operations-and-route-management/custom-workspace-layouts.md)
