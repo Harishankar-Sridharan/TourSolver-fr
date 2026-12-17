@@ -21,6 +21,7 @@ Utilisez les pages de cette section pour optimiser vos livraisons, partager vos 
 * **Agrandir ou réduire la vue Gantt** : masquez en un clic les colonnes Date et Livreur pour donner plus de place à la frise chronologique du tableau des tournées.
 * **Dispositions d’espace de travail personnalisées** : enregistrez la disposition de vos panneaux sous un nom, changez de disposition en un clic et partagez une disposition avec votre équipe.
 * **Modifier les véhicules depuis une simulation** : testez les contraintes d’un véhicule dans une simulation sans modifier ses paramètres permanents, puis appliquez les changements qui fonctionnent.
+* **Planifier les équipes de nuit avec une heure de début d’optimisation** : démarrez l’optimisation à une heure de la journée, pour que les équipes de nuit soient planifiées correctement et que les équipes de jour passent automatiquement au jour suivant.
 * **Affecter des secteurs (sectorisation)** : créez des secteurs équilibrés et affectez une ressource à chaque secteur.
 * **Créer un tableau de bord de suivi** : créez un tableau de bord avec les indicateurs que vous souhaitez suivre.
 
@@ -39,6 +40,7 @@ Utilisez les pages de cette section pour optimiser vos livraisons, partager vos 
 * [Agrandir ou réduire la vue Gantt](expand-or-compress-the-gantt-view.md)
 * [Dispositions d’espace de travail personnalisées](custom-workspace-layouts.md)
 * [Modifier les véhicules depuis une simulation](edit-vehicles-from-a-simulation.md)
+* [Planifier les équipes de nuit avec une heure de début d’optimisation](plan-night-shifts-with-an-optimization-start-time.md)
 * [Affecter des secteurs (sectorisation)](assign-territories-sectorization.md)
 * [Créer un tableau de bord de suivi](create-a-monitoring-dashboard.md)
 
