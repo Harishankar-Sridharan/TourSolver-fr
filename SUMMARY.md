@@ -20,11 +20,14 @@
   * [Gérer les agences](import-and-data-setup/manage-agencies.md)
   * [Corriger les adresses non géocodées](import-and-data-setup/fix-addresses-that-are-not-geocoded.md)
   * [Créer et utiliser des zones de transit interdit](import-and-data-setup/create-and-use-forbidden-transit-areas.md)
+  * [Configurer l’ordre et la visibilité des onglets du bandeau](import-and-data-setup/configure-the-header-tab-order-and-visibility.md)
 * [Gestion des ressources et des véhicules](resource-and-vehicle-management/README.md)
   * [Création d'une ressource](resource-and-vehicle-management/creating-a-resource.md)
   * [Modifier une ressource et les contraintes associées](resource-and-vehicle-management/modifying-a-resource-and-associated-constraints.md)
   * [Renommer une quantité d'un véhicule](resource-and-vehicle-management/rename-a-quantity-of-a-vehicle.md)
   * [Configurer des vitesses variables](resource-and-vehicle-management/configure-variable-speeds.md)
+  * [Afficher les identifiants des équipes et des véhicules](resource-and-vehicle-management/show-team-and-vehicle-identifiers.md)
+  * [Modifier les plages d’ouverture](resource-and-vehicle-management/edit-opening-windows.md)
 
 ## Guide des opérations
 
@@ -43,6 +46,8 @@
   * [Dispositions d’espace de travail personnalisées](operations-and-route-management/custom-workspace-layouts.md)
   * [Modifier les véhicules depuis une simulation](operations-and-route-management/edit-vehicles-from-a-simulation.md)
   * [Planifier les équipes de nuit avec une heure de début d’optimisation](operations-and-route-management/plan-night-shifts-with-an-optimization-start-time.md)
+  * [Identifier les tournées sur plusieurs jours dans Réalisation](operations-and-route-management/identify-multi-day-routes-on-fulfillment.md)
+  * [Renommer une tournée dans une simulation](operations-and-route-management/rename-a-route-in-a-simulation.md)
   * [Affecter des secteurs (sectorisation)](operations-and-route-management/assign-territories-sectorization.md)
   * [Créer un tableau de bord de suivi](operations-and-route-management/create-a-monitoring-dashboard.md)
 * [Simulation](simulation/simulation.md)

@@ -16,6 +16,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Affecter des secteurs (sectorisation)](../operations-and-route-management/assign-territories-sectorization.md) | Opérations et gestion des tournées | Répartissez vos clients en secteurs équilibrés, affectez une ressource à chaque secteur, et assurez-vous que l’optimisation respecte les secteurs. |
 | [Affecter des tournées](../simulation/simulation-routes-assign.md) | Simulation | Cette page explique comment affecter les tournées sélectionnées. |
 | [Afficher la carte](../simulation/simulation-map.md) | Simulation | Cette page explique comment utiliser le panneau Carte pour voir où se trouvent vos livraisons et vos tournées. |
+| [Afficher les identifiants des équipes et des véhicules](../resource-and-vehicle-management/show-team-and-vehicle-identifiers.md) | Gestion des ressources et des véhicules | Retrouvez l’identifiant interne de chaque équipe et véhicule dans l’interface et dans les exports, pour les intégrations API et les systèmes externes. |
 | [Afficher une tournée](../simulation/simulation-routes-view-route.md) | Simulation | Cette page explique comment ouvrir une tournée pour voir ses arrêts, ses horaires et ses totaux. |
 | [Agrandir ou réduire la vue Gantt](../operations-and-route-management/expand-or-compress-the-gantt-view.md) | Opérations et gestion des tournées | Masquez en un clic les colonnes Date et Livreur d’un tableau des tournées, pour que l’axe du temps occupe toute la largeur et que vous lisiez l’horaire de chaque arrêt. |
 | [Ajouter depuis les clients](../simulation/simulation-deliveries-add-from-customers.md) | Simulation | Cette page explique comment ajouter des livraisons à une simulation à partir de votre liste de clients. |
@@ -50,6 +51,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Configuration générale](../customer-communication/general-configuration.md) | Communication client | Le Configuration générale de la communication client l'écran vous permet d'activer, de désactiver et de personnaliser les paramètres de base pour l'envoi de messages sortants à vos clients. |
 | [Configurer des vitesses variables](../resource-and-vehicle-management/configure-variable-speeds.md) | Gestion des ressources et des véhicules | Rendez les temps de trajet de vos tournées plus réalistes en appliquant des vitesses différentes selon l’heure de la journée, par exemple des vitesses plus lentes aux heures de pointe ou dans les embouteillages en ville. |
 | [Configurer les paramètres d’optimisation](../simulation/simulation-optimization-settings.md) | Simulation | Cette page explique comment utiliser la fenêtre Paramètres d’optimisation pour définir les paramètres utilisés par une optimisation. |
+| [Configurer l’ordre et la visibilité des onglets du bandeau](../import-and-data-setup/configure-the-header-tab-order-and-visibility.md) | Import et configuration des données | Définissez l’ordre des onglets du bandeau et masquez les onglets dont vos utilisateurs n’ont pas besoin, dans un tableau modifiable directement. |
 | [Consulter les détails d’une tournée](../simulation/simulation-details.md) | Simulation | Cette page explique comment utiliser le panneau Détails pour consulter les totaux de vos tournées. |
 | [Consulter les plannings](../simulation/simulation-details-agendas.md) | Simulation | Cette page explique comment utiliser la vue Plannings pour voir quand vos livreurs sont disponibles. |
 | [Corriger les adresses non géocodées](../import-and-data-setup/fix-addresses-that-are-not-geocoded.md) | Import et configuration des données | Vérifiez la précision avec laquelle TourSolver a localisé chaque adresse de votre import, et corrigez les adresses introuvables ou mal positionnées. |
@@ -100,6 +102,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
+| [Identifier les tournées sur plusieurs jours dans Réalisation](../operations-and-route-management/identify-multi-day-routes-on-fulfillment.md) | Opérations et gestion des tournées | Voyez quelle journée d’une tournée sur plusieurs jours vous consultez sur la page Réalisation, grâce à un badge D1, D2 ou D3 et au statut de chaque journée. |
 | [Import des livraisons](../import-and-data-setup/import-of-deliveries.md) | Import et configuration des données | Bienvenue ! |
 | [Import et configuration des données](../import-and-data-setup/README.md) | Import et configuration des données | Utilisez les pages de cette section pour configurer vos dépôts et vos utilisateurs, et pour importer vos livraisons dans TourSolver. |
 | [Inverser des tournées](../simulation/simulation-routes-reverse.md) | Simulation | Cette page explique comment inverser l’ordre des arrêts des tournées sélectionnées. |
@@ -110,6 +113,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | -------- | ------- | ------------------------------- |
 | [2. Mes données sont-elles sécurisées et confidentielles ?](../faq/how-secure-and-confidential-is-my-data.md) | FAQ | TourSolver est conçu autour du architecture Cloud Microsoft Azure. |
 | [Modifier l'adresse d'une livraison](../import-and-data-setup/modify-address-of-a-delivery.md) | Import et configuration des données | Bienvenue ! |
+| [Modifier les plages d’ouverture](../resource-and-vehicle-management/edit-opening-windows.md) | Gestion des ressources et des véhicules | Définissez les horaires d’ouverture, les plages de service et les horaires récurrents des véhicules, ressources et dépôts dans un seul éditeur. |
 | [Modifier les tournées manuellement : réordonner, verrouiller et annuler](../operations-and-route-management/edit-routes-manually-reorder-lock-and-undo.md) | Opérations et gestion des tournées | Modifiez vos tournées après l’optimisation : réordonnez ou verrouillez une tournée, annulez une modification manuelle, affectez une visite à la main, et affectez une visite à une ressource qui n’a pas encore de tournée. |
 | [Modifier les véhicules depuis une simulation](../operations-and-route-management/edit-vehicles-from-a-simulation.md) | Opérations et gestion des tournées | Modifiez les plages horaires, les capacités, les compétences et les pauses d’un véhicule dans une simulation, réoptimisez, puis appliquez les changements qui fonctionnent aux paramètres permanents. |
 | [Modifier une livraison](../simulation/simulation-deliveries-change-delivery.md) | Simulation | Cette page explique comment modifier les informations d’une livraison dans une simulation. |
@@ -168,6 +172,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
 | [Renommer une quantité d'un véhicule](../resource-and-vehicle-management/rename-a-quantity-of-a-vehicle.md) | Gestion des ressources et des véhicules | Renommer une quantité de véhicule vous aide à personnaliser la terminologie de votre système. |
+| [Renommer une tournée dans une simulation](../operations-and-route-management/rename-a-route-in-a-simulation.md) | Opérations et gestion des tournées | Donnez un nom parlant à une tournée d’un scénario directement dans la simulation. |
 | [Réordonner des tournées](../simulation/simulation-routes-reorder.md) | Simulation | Cette page explique comment modifier l’ordre des arrêts des tournées sélectionnées. |
 
 ## S

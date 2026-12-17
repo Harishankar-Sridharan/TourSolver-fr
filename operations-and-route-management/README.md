@@ -22,6 +22,8 @@ Utilisez les pages de cette section pour optimiser vos livraisons, partager vos 
 * **Dispositions d’espace de travail personnalisées** : enregistrez la disposition de vos panneaux sous un nom, changez de disposition en un clic et partagez une disposition avec votre équipe.
 * **Modifier les véhicules depuis une simulation** : testez les contraintes d’un véhicule dans une simulation sans modifier ses paramètres permanents, puis appliquez les changements qui fonctionnent.
 * **Planifier les équipes de nuit avec une heure de début d’optimisation** : démarrez l’optimisation à une heure de la journée, pour que les équipes de nuit soient planifiées correctement et que les équipes de jour passent automatiquement au jour suivant.
+* **Identifier les tournées sur plusieurs jours dans Réalisation** : voyez quel jour d’une tournée sur plusieurs jours vous suivez, grâce à un badge D1, D2 ou D3.
+* **Renommer une tournée dans une simulation** : renommez les tournées d’un scénario directement dans la simulation.
 * **Affecter des secteurs (sectorisation)** : créez des secteurs équilibrés et affectez une ressource à chaque secteur.
 * **Créer un tableau de bord de suivi** : créez un tableau de bord avec les indicateurs que vous souhaitez suivre.
 
@@ -43,6 +45,8 @@ Utilisez les pages de cette section pour optimiser vos livraisons, partager vos 
 * [Planifier les équipes de nuit avec une heure de début d’optimisation](plan-night-shifts-with-an-optimization-start-time.md)
 * [Affecter des secteurs (sectorisation)](assign-territories-sectorization.md)
 * [Créer un tableau de bord de suivi](create-a-monitoring-dashboard.md)
+* [Identifier les tournées sur plusieurs jours dans Réalisation](identify-multi-day-routes-on-fulfillment.md)
+* [Renommer une tournée dans une simulation](rename-a-route-in-a-simulation.md)
 
 ## Conseils
 

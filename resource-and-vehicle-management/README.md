@@ -13,6 +13,8 @@ Utilisez les pages de cette section pour créer et gérer les ressources et les 
 * **Modifier une ressource et les contraintes associées** : modifiez les lieux, les capacités et les horaires de travail d’une ressource.
 * **Renommer une quantité d'un véhicule** : personnalisez les noms des quantités du véhicule.
 * **Configurer des vitesses variables** : appliquez des vitesses différentes selon l’heure de la journée, par exemple aux heures de pointe.
+* **Afficher les identifiants des équipes et des véhicules** : retrouvez les identifiants internes de vos équipes et véhicules dans l’interface et dans les exports.
+* **Modifier les plages d’ouverture** : définissez les horaires d’ouverture, les plages de service et les horaires récurrents des véhicules, ressources et dépôts.
 
 ## Fonctionnalités
 
@@ -20,6 +22,8 @@ Utilisez les pages de cette section pour créer et gérer les ressources et les 
 * [Modifier une ressource et les contraintes associées](modifying-a-resource-and-associated-constraints.md)
 * [Renommer une quantité d'un véhicule](rename-a-quantity-of-a-vehicle.md)
 * [Configurer des vitesses variables](configure-variable-speeds.md)
+* [Afficher les identifiants des équipes et des véhicules](show-team-and-vehicle-identifiers.md)
+* [Modifier les plages d’ouverture](edit-opening-windows.md)
 
 ## Conseils
 

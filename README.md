@@ -89,6 +89,11 @@ Aucune installation n’est nécessaire : TourSolver fonctionne dans votre navig
 | Enregistrer et changer mes dispositions de panneaux | [Dispositions d’espace de travail personnalisées](operations-and-route-management/custom-workspace-layouts.md) |
 | Tester des changements de véhicule sans toucher aux paramètres permanents | [Modifier les véhicules depuis une simulation](operations-and-route-management/edit-vehicles-from-a-simulation.md) |
 | Planifier des équipes de nuit qui travaillent après minuit | [Planifier les équipes de nuit avec une heure de début d’optimisation](operations-and-route-management/plan-night-shifts-with-an-optimization-start-time.md) |
+| Suivre une tournée sur plusieurs jours | [Identifier les tournées sur plusieurs jours dans Réalisation](operations-and-route-management/identify-multi-day-routes-on-fulfillment.md) |
+| Renommer une tournée d’un scénario | [Renommer une tournée dans une simulation](operations-and-route-management/rename-a-route-in-a-simulation.md) |
+| Trouver les identifiants de mes équipes et véhicules | [Afficher les identifiants des équipes et des véhicules](resource-and-vehicle-management/show-team-and-vehicle-identifiers.md) |
+| Définir des horaires d’ouverture et des horaires récurrents | [Modifier les plages d’ouverture](resource-and-vehicle-management/edit-opening-windows.md) |
+| Choisir les onglets du bandeau que voient mes utilisateurs | [Configurer l’ordre et la visibilité des onglets du bandeau](import-and-data-setup/configure-the-header-tab-order-and-visibility.md) |
 | Découvrir les nouveautés de TourSolver | [Version d’hiver 2027](latest-updates/winter-release-2027.md) |
 | Comprendre pourquoi des visites ne sont pas planifiées | [Diagnostiquer les visites non planifiées et les tournées incohérentes](operations-and-route-management/diagnose-unplanned-visits-and-inconsistent-routes.md) et [23. Pourquoi aucune visite n’est-elle planifiée après l’optimisation ?](faq/why-are-no-visits-planned-after-the-optimization.md) |
 | Envoyer les tournées sur le téléphone de mes chauffeurs | [Partager une tournée avec l'application mobile](operations-and-route-management/share-a-tour-with-the-mobile-app.md) |

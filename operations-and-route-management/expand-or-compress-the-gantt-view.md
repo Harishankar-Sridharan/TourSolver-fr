@@ -5,7 +5,7 @@ Donnez plus de place à la frise chronologique de votre tableau des tournées en
 ## Avant de commencer
 
 * Connectez-vous à **TourSolver**.
-* Ouvrez un tableau des tournées dans la vue Gantt : le panneau **Tournées** d’une simulation (icône Gantt), ou l’onglet **Agenda** de la page **Réalisation**. Voir [Optimiser vos livraisons](optimize-your-deliveries.md).
+* Ouvrez un tableau des tournées dans la vue Gantt : le panneau **Tournées** d’une simulation (icône Gantt), ou l’onglet **Planning** de la page **Réalisation**. Voir [Optimiser vos livraisons](optimize-your-deliveries.md).
 
 <figure><img src="../.gitbook/assets/TSGanttExpand_Routes_FR_001.jpg" alt="Le panneau Tournées d’une simulation dans la vue Gantt, avec les colonnes Date et Nom à côté de la frise chronologique"><figcaption></figcaption></figure>
 
@@ -16,7 +16,7 @@ Donnez plus de place à la frise chronologique de votre tableau des tournées en
 * **Mode agrandi** : les colonnes **Date** et **Livreur** sont masquées et l’axe du temps occupe la largeur libérée. Le nom de la tournée, les cases à cocher et les icônes de statut restent visibles. La disposition des panneaux ne change pas.
 * **Infobulle de la tournée** : survolez l’icône d’information d’une tournée pour afficher son nom, son livreur, sa date, son statut et ses alertes, même lorsque les colonnes **Date** et **Livreur** sont masquées.
 * **Choix enregistré** : TourSolver mémorise le mode pour chaque utilisateur et pour chaque page. À votre retour, la vue Gantt s’ouvre telle que vous l’avez laissée.
-* **Disponible sur** : l’onglet **Agenda** de la page **Réalisation** et le panneau **Tournées** d’une simulation.
+* **Disponible sur** : l’onglet **Planning** de la page **Réalisation** et le panneau **Tournées** d’une simulation.
 
 <figure><img src="../.gitbook/assets/TSGanttExpand_001.jpg" alt="Le tableau des tournées en mode réduit, avec les colonnes Date et Livreur mises en évidence à côté d’une frise chronologique étroite"><figcaption></figcaption></figure>
 
@@ -58,7 +58,7 @@ Les colonnes **Date** et **Livreur** s’affichent de nouveau à côté de la fr
 
 ### Résultat
 
-Le bouton fonctionne de la même façon que dans l’onglet **Agenda** de la page **Réalisation**, et TourSolver enregistre aussi votre choix pour la page de simulation.
+Le bouton fonctionne de la même façon que dans l’onglet **Planning** de la page **Réalisation**, et TourSolver enregistre aussi votre choix pour la page de simulation.
 
 <figure><img src="../.gitbook/assets/TSGanttExpand_005.jpg" alt="Le tableau des tournées de la simulation en mode agrandi"><figcaption></figcaption></figure>
 

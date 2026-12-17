@@ -16,6 +16,7 @@ Utilisez les pages de cette section pour configurer vos dépôts et vos utilisat
 * **Gérer les agences** : partagez des ressources entre agences et déplacez des utilisateurs et des livreurs vers une autre agence.
 * **Corriger les adresses non géocodées** : vérifiez la précision du géocodage de vos adresses et corrigez les adresses erronées.
 * **Créer et utiliser des zones de transit interdit** : dessinez les zones que vos véhicules ne doivent pas traverser et utilisez-les dans l’optimisation.
+* **Configurer l’ordre et la visibilité des onglets du bandeau** : choisissez l’ordre et la visibilité des onglets du bandeau pour tous les utilisateurs.
 
 ## Fonctionnalités
 
@@ -26,6 +27,7 @@ Utilisez les pages de cette section pour configurer vos dépôts et vos utilisat
 * [Gérer les agences](manage-agencies.md)
 * [Corriger les adresses non géocodées](fix-addresses-that-are-not-geocoded.md)
 * [Créer et utiliser des zones de transit interdit](create-and-use-forbidden-transit-areas.md)
+* [Configurer l’ordre et la visibilité des onglets du bandeau](configure-the-header-tab-order-and-visibility.md)
 
 ## Conseils
 
